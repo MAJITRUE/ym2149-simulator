@@ -67,15 +67,26 @@ Just open `index.html`.
 
 There are 26 songs, each in two versions. v2 is a different arrangement of v1, except for "Sea", where v2 is a different song. v2 can also be played by two or three chips in stereo, with more parts. The demo page starts with three chips.
 
-The demo page plays them with sheet music (up to eight parts with three chips). You can also edit them, or write your own, in a piano roll editor. In a new song, write the melody and the backing is added automatically. PDF, MIDI and MusicXML files are in [`scores`](scores).
+The demo page plays them with sheet music (up to eight parts with three chips). PDF, MIDI and MusicXML files are in [`scores`](scores).
 
-![Sheet music](docs/score.png)
+[![Sheet music](docs/score.png)](https://majitrue.github.io/ym2149-simulator/#en)
 
 ## Extra: mini games
 
 Six games use the songs as background music: a bullet hell shooter, a platformer, an RPG, a 3D rail shooter, a vertical shooter and a racing game. They work with a keyboard, touch or a gamepad.
 
-![Platformer](docs/game.png)
+[![Platformer](docs/game.png)](https://majitrue.github.io/ym2149-simulator/#en)
+
+## Extra: song editor
+
+You can write your own songs in a piano roll, or edit the ones that are already there. Press "Edit" on the demo page.
+
+- Write a melody and the backing is added automatically, in one of seven genres
+- Up to nine channels with three chips, with a mixer (volume, pan, mute and solo)
+- Copy and paste, undo, loop and zoom
+- Save your song as PDF, MIDI or MusicXML from the sheet music
+
+[![Song editor](docs/editor-en.png)](https://majitrue.github.io/ym2149-simulator/#en)
 
 ## Files
 
