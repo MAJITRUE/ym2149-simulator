@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ym2149.js</title>
+<!-- モジュールを読むので、ファイルを直接開くと動きません。 npx serve などで開いてください -->
+<button id="play">鳴らす</button>
+<script type="module">
+import { YM2149 } from '../ym2149.js';
+import { FRAMES, frame } from './tune.js';
+
+document.getElementById('play').onclick = () => {
+  const audio = new AudioContext();
+  const psg = new YM2149({ sampleRate: audio.sampleRate });
+  const perFrame = audio.sampleRate / 60;
+  const buffer = audio.createBuffer(1, Math.ceil(FRAMES * perFrame), audio.sampleRate);
+  const out = buffer.getChannelData(0);
+  for (let f = 0; f < FRAMES; f++) {
+    frame(psg, f);
+    psg.render(out.subarray(Math.round(f * perFrame), Math.round((f + 1) * perFrame)));
+  }
+  const source = audio.createBufferSource();
+  source.buffer = buffer;
+  source.loop = true;
+  source.connect(audio.destination);
+  source.start();
+  document.getElementById('play').disabled = true;
+};
+</script>
+</html>

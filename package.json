@@ -1,0 +1,20 @@
+{
+  "name": "ym2149-simulator",
+  "version": "1.0.0",
+  "description": "JavaScript port of ym2149_audio, a YM2149 / AY-3-8910 core for FPGAs. Runs in browsers and Node.js",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": {
+      "types": "./ym2149.d.ts",
+      "default": "./ym2149.js"
+    }
+  },
+  "types": "./ym2149.d.ts",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "(MIT AND BSD-3-Clause)",
+  "author": "nagakurage",
+  "repository": "github:MAJITRUE/ym2149-simulator"
+}
