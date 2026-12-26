@@ -67,7 +67,7 @@ npx serve              # /examples/play.html か /examples/two-chips.html をブ
 
 26曲あります。それぞれv1とv2の2種類で、v2はアレンジを変えたものです（「海」のv2だけは別の曲です）。v2は、チップを2つか3つに増やして、パートの多いステレオのアレンジでも鳴らせます。デモページは、3つで鳴らす設定で始まります。
 
-デモページで譜面を見ながら再生できます（譜面は1チップ用のパートです）。PDF、MIDI、MusicXMLは [`scores`](scores) にあります。
+デモページで譜面を見ながら再生できます（3チップでは最大8段です）。PDF、MIDI、MusicXMLは [`scores`](scores) にあります。
 
 ![譜面](docs/score.png)
 
