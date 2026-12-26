@@ -8,7 +8,7 @@ FPGA向けのYM2149コア [ym2149_audio](https://github.com/dnotq/ym2149_audio)�
 
 **[デモを開く](https://majitrue.github.io/ym2149-simulator/)**
 
-![デモページ](docs/screenshot.png)
+[![デモページ](docs/screenshot.png)](https://majitrue.github.io/ym2149-simulator/#ja)
 
 ## 使い方
 

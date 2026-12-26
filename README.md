@@ -8,7 +8,7 @@ As extras, it comes with original songs and mini games that use them as backgrou
 
 **[Open the demo](https://majitrue.github.io/ym2149-simulator/#en)**
 
-![Demo page](docs/screenshot-en.png)
+[![Demo page](docs/screenshot-en.png)](https://majitrue.github.io/ym2149-simulator/#en)
 
 ## Usage
 
