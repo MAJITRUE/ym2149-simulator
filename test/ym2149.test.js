@@ -61,6 +61,33 @@ test('envelope shapes start and end where they should', () => {
   assert.ok(triangle.slice(1).every((v, i) => Math.abs(v - triangle[i]) <= 1));
 });
 
+test('A, B and C added together are the same sound as render()', () => {
+  const together = new YM2149(), apart = new YM2149();
+  for (let f = 0; f < 60; f++) {
+    for (const psg of [together, apart]) {
+      for (const [reg, value] of [[0, 100 + f], [2, 90], [4, 3], [5, 2], [6, f & 31], [7, 0b011000], [8, 15], [9, 16], [10, 12], [11, 60]]) psg.write(reg, value);
+      if (f % 20 === 0) psg.write(13, 14);
+    }
+    const all = together.render(735);
+    const [a, b, c] = apart.renderChannels(735);
+    for (let i = 0; i < 735; i++) assert.ok(Math.abs(a[i] + b[i] + c[i] - all[i]) < 1e-5);
+    assert.ok(rms(a) > 0.01 && rms(b) > 0.01 && rms(c) > 0.01);
+  }
+});
+
+test('two chips do not touch each other', () => {
+  const one = new YM2149(), alone = new YM2149(), other = new YM2149();
+  for (const psg of [one, alone]) {
+    psg.write(0, 142);
+    psg.write(7, 0x3e);
+    psg.write(8, 15);
+  }
+  other.write(0, 50);
+  other.write(8, 9);
+  other.render(1000);
+  assert.deepEqual(one.render(4410), alone.render(4410));
+});
+
 // index.html is one file that works by itself, so it has its own copy of the chip.
 // This runs that copy and ym2149.js with the same register writes: every sample must be equal
 test('index.html and ym2149.js make the same sound', () => {

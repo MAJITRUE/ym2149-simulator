@@ -32,6 +32,7 @@ const samples = psg.render(44100); // 1秒分（Float32Array、-1〜1）
 | `write(reg, value)` | レジスタ（0〜13）に書き込む |
 | `read(reg)` | レジスタを読み出す |
 | `render(n)` | nサンプル分の音声を生成する。`Float32Array` を渡すと、そこに書き込む |
+| `renderChannels(n)` | `render(n)` と同じ音を、チャンネルA、B、Cに分けて返す |
 | `setTone(ch, hz)` | チャンネル（0〜2）の周波数を設定する |
 | `mute[ch] = true` | チャンネルをミュートする |
 | `reset()` | リセットする |
@@ -40,11 +41,17 @@ const samples = psg.render(44100); // 1秒分（Float32Array、-1〜1）
 
 I/Oポート（レジスタ14、15）には対応していません。
 
+### ステレオと複数のチップ
+
+実物のチップにステレオの機能はありませんが、A、B、Cの音は別々の端子から出ます。`renderChannels` も同じように3つを分けて返すので、好きなように左右へ振り分けられます。3つを足すと `render` と同じ音になります。
+
+`new YM2149()` を1つ作るごとに、別のチップになります。それぞれの出力を足せば、6音以上を鳴らせます。2つのチップをステレオで鳴らす見本があります（[聴く](https://majitrue.github.io/ym2149-simulator/examples/two-chips.html)、[コード](examples/two-chips.js)）。
+
 サンプルコードは [`examples`](examples) にあります。
 
 ```sh
 node examples/wav.js   # tune.wav を書き出す
-npx serve              # /examples/play.html をブラウザで開く
+npx serve              # /examples/play.html か /examples/two-chips.html をブラウザで開く
 ```
 
 ## デモページ

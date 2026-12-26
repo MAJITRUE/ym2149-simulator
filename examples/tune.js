@@ -2,9 +2,9 @@
 // frame(psg, f) writes the registers for one 60th of a second
 import { noteToHz } from '../ym2149.js';
 
-const MELODY = [76, 79, 84, 83, 79, 76, 74, 72, 74, 77, 81, 79, 77, 74, 72, 0];
+export const MELODY = [76, 79, 84, 83, 79, 76, 74, 72, 74, 77, 81, 79, 77, 74, 72, 0];
 const CHORDS = [[60, 64, 67], [57, 60, 64], [53, 57, 60], [55, 59, 62]];
-const STEP = 9; // frames for one note
+export const STEP = 9; // frames for one note
 export const FRAMES = MELODY.length * STEP;
 
 export function frame(psg, f) {

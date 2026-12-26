@@ -22,6 +22,8 @@ export class YM2149 {
   read(reg: number): number;
   sample(): number;
   render(target: number | Float32Array): Float32Array;
+  /** A, B and C separately. Together they are the same sound as render() */
+  renderChannels(target: number | Float32Array[]): Float32Array[];
   setTone(channel: 0 | 1 | 2, hz: number): void;
 }
 

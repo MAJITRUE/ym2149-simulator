@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YM2149 × 2</title>
+<!-- モジュールを読むので、ファイルを直接開くと動きません。 npx serve などで開いてください -->
+<button id="play">鳴らす / Play</button>
+<label><input type="checkbox" id="second" checked> 2つ目のチップ / Second chip</label>
+<script type="module">
+import { render } from './two-chips.js';
+
+const second = document.getElementById('second');
+
+document.getElementById('play').onclick = (e) => {
+  e.target.disabled = true;
+  const audio = new AudioContext();
+  const start = audio.currentTime + 0.1;
+  render(audio.sampleRate).forEach((sides, i) => {
+    const buffer = audio.createBuffer(2, sides[0].length, audio.sampleRate);
+    sides.forEach((samples, side) => buffer.copyToChannel(samples, side));
+    const source = audio.createBufferSource();
+    source.buffer = buffer;
+    source.loop = true;
+    const gain = audio.createGain();
+    source.connect(gain).connect(audio.destination);
+    source.start(start);
+    if (i === 1) {
+      gain.gain.value = second.checked ? 1 : 0;
+      second.onchange = () => (gain.gain.value = second.checked ? 1 : 0);
+    }
+  });
+};
+</script>
+</html>

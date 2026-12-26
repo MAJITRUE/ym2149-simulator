@@ -32,6 +32,7 @@ To play music, write the registers every 1/60 second and call `render(sampleRate
 | `write(reg, value)` | Writes a register (0 to 13) |
 | `read(reg)` | Reads a register |
 | `render(n)` | Generates n samples. Pass a `Float32Array` to fill it instead |
+| `renderChannels(n)` | Same as `render(n)`, but returns channels A, B and C separately |
 | `setTone(ch, hz)` | Sets the frequency of a channel (0 to 2) |
 | `mute[ch] = true` | Mutes a channel |
 | `reset()` | Resets the chip |
@@ -40,11 +41,17 @@ To play music, write the registers every 1/60 second and call `render(sampleRate
 
 The I/O ports (registers 14 and 15) are not supported.
 
+### Stereo and multiple chips
+
+The chip has no stereo, but A, B and C come out of separate pins. `renderChannels` works the same way, so you can place each channel left or right yourself. Added together, the three are the same sound as `render`.
+
+Each `new YM2149()` is a separate chip. Add their outputs together for six voices or more. There is an example with two chips in stereo: [listen](https://majitrue.github.io/ym2149-simulator/examples/two-chips.html), [code](examples/two-chips.js).
+
 Sample code is in [`examples`](examples).
 
 ```sh
 node examples/wav.js   # writes tune.wav
-npx serve              # then open /examples/play.html
+npx serve              # then open /examples/play.html or /examples/two-chips.html
 ```
 
 ## Demo page

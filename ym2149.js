@@ -171,11 +171,11 @@ export class YM2149 {
   }
 
   clearOutput() {
-    this.history = new Float32Array(256);
+    this.history = [0, 1, 2, 3].map(() => new Float32Array(256)); // A, B, C and their sum
     this.head = 0;
     this.phase = 0;
-    this.lastIn = 0;
-    this.lastOut = 0;
+    this.lastIn = [0, 0, 0, 0];
+    this.lastOut = [0, 0, 0, 0];
   }
 
   /** Silence, all registers 0. */
@@ -193,25 +193,41 @@ export class YM2149 {
     return this.chip.regs[reg];
   }
 
-  /** The next sample, about -1 to 1, without the constant part of the chip's output. */
-  sample() {
+  /** Runs the chip up to the next sample. */
+  advance() {
+    const [a, b, c, all] = this.history;
     this.phase += this.clock / 8 / this.sampleRate;
     while (this.phase >= 1) {
       this.phase--;
       this.chip.step();
-      let sum = 0;
-      for (let i = 0; i < 3; i++) if (!this.mute[i]) sum += GAIN[this.chip.level(i)];
       this.head = (this.head + 1) & 255;
-      this.history[this.head] = sum;
+      const x = this.mute[0] ? 0 : GAIN[this.chip.level(0)];
+      const y = this.mute[1] ? 0 : GAIN[this.chip.level(1)];
+      const z = this.mute[2] ? 0 : GAIN[this.chip.level(2)];
+      a[this.head] = x;
+      b[this.head] = y;
+      c[this.head] = z;
+      all[this.head] = x + y + z;
     }
+  }
+
+  /** Filtered output of A, B, C (0 to 2) or all together (3), without its constant part. */
+  output(i) {
     const row = this.filter[Math.round(this.phase * PHASES)];
+    const history = this.history[i];
     let y = 0;
-    for (let k = 0; k < TAPS; k++) y += row[k] * this.history[(this.head - k) & 255];
+    for (let k = 0; k < TAPS; k++) y += row[k] * history[(this.head - k) & 255];
 
     const input = y / 3;
-    this.lastOut = input - this.lastIn + 0.9995 * this.lastOut;
-    this.lastIn = input;
-    return this.lastOut;
+    this.lastOut[i] = input - this.lastIn[i] + 0.9995 * this.lastOut[i];
+    this.lastIn[i] = input;
+    return this.lastOut[i];
+  }
+
+  /** The next sample, about -1 to 1. */
+  sample() {
+    this.advance();
+    return this.output(3);
   }
 
   /**
@@ -223,6 +239,21 @@ export class YM2149 {
   render(target) {
     const out = typeof target === 'number' ? new Float32Array(Math.round(target)) : target;
     for (let i = 0; i < out.length; i++) out[i] = this.sample();
+    return out;
+  }
+
+  /**
+   * Like render(), but A, B and C separately, as on the three output pins of the chip.
+   * Added together they are the same sound as render(). Use only one of the two on a chip.
+   * @param {number|Float32Array[]} target how many samples, or three arrays to fill
+   * @returns {Float32Array[]} [A, B, C]
+   */
+  renderChannels(target) {
+    const out = typeof target === 'number' ? [0, 1, 2].map(() => new Float32Array(Math.round(target))) : target;
+    for (let i = 0; i < out[0].length; i++) {
+      this.advance();
+      for (let ch = 0; ch < 3; ch++) out[ch][i] = this.output(ch);
+    }
     return out;
   }
 
