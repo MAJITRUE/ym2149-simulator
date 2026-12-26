@@ -45,18 +45,19 @@ input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--k,var(--go)
 #sc{display:block;width:100%;height:clamp(250px,40vh,340px);margin:14px 0}
 .sw{position:relative}#sl button{position:absolute;left:0;width:44px;min-height:0;padding:0;border:0;background:none;display:grid;align-items:center;justify-items:start}#sl i{font:16px/1 DotGothic16,monospace;display:grid;place-items:center;width:28px;height:26px;max-height:92%;border:1px solid currentColor;border-radius:5px}#ma0{color:var(--a)}#ma1{color:var(--b)}#ma2{color:var(--c)}#sl button[aria-pressed=false]{color:#6f9698}#sl button[aria-pressed=false] i{border-style:dashed;text-decoration:line-through}
 .top .w{position:relative}.lk{position:absolute;right:10px;top:-12px;display:flex;z-index:1}.lk :is(a,button){display:flex;align-items:center;gap:5px;min-height:36px;padding:4px 6px;border:0;background:none;color:#a5c7c8;font-size:13px;line-height:1.2;text-decoration:none;white-space:nowrap}.lk svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.lk a:hover{text-decoration:underline}
-.op{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;align-items:center;font-size:15px}
+.op{display:flex;flex-wrap:wrap;gap:10px 14px;margin-top:14px;align-items:center;font-size:15px}
 .op label{display:flex;gap:10px;align-items:center}
-.op input{width:130px}
-.ve{display:flex;align-items:center;white-space:nowrap}.ve button{min-height:36px;min-width:42px;padding:2px 8px;background:none;border-color:#5f8a8e;color:#e9f5f4;border-radius:6px 0 0 6px;margin-left:8px}.ve button+button{border-radius:0 6px 6px 0;margin-left:-2px}.ve button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#1b1700}
+.op input{width:90px}
+.ve{display:flex;align-items:center;white-space:nowrap}.ve button{min-height:36px;min-width:42px;padding:2px 8px;background:none;border-color:#5f8a8e;color:#e9f5f4;border-radius:6px 0 0 6px;margin-left:8px}.ve button+button{border-radius:0 6px 6px 0;margin-left:-2px}#nc{display:flex}#nc button{min-width:36px}#nc button:nth-child(2){border-radius:0}.ve button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#1b1700}
 #lb{min-height:36px;padding:2px 10px;background:none;border-color:#5f8a8e;color:#e9f5f4;white-space:nowrap;font-variant-numeric:tabular-nums}
 #lg{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:21;width:min(520px,calc(100vw - 24px));padding:12px 14px 14px;border-radius:10px;background:#12343a;color:#e9f5f4;border:2px solid #5f8a8e;box-shadow:0 8px 30px #0009}#lg[hidden]{display:none}#lg h2{margin:0;font-size:20px;flex:1}#lg p{margin:6px 0 8px;font-size:13px;line-height:1.5;color:#b9d3d3}#lg button{background:none;border-color:#5f8a8e;color:#e9f5f4;min-height:40px;padding:4px 12px}#lg button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#1b1700}.lt,.lr{display:flex;gap:8px;align-items:center}.lr+.lr{margin-top:8px}.lr input{flex:1;--k:#ffd23f}.lr button[data-s]{flex:1 1 auto;padding:4px 6px;font-size:14px}body.play #lg{display:none}@media(max-width:560px){#lg .lr button[data-s]{white-space:nowrap;font-size:12px;padding:0 2px}}@media(max-width:340px){#lg .lr button[data-s]{font-size:11px;padding:0}}@media(max-height:640px){#lg{bottom:4px;padding:6px 12px 8px}#lg p{margin:3px 0 4px;font-size:12px;line-height:1.4}#lg button{min-height:34px}.lr+.lr{margin-top:5px}}@media(max-height:520px){#lg{top:4px;bottom:auto}}
 @media(max-width:760px),(max-height:560px){.top{padding:10px 0 4px}.hd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.hd>div:not(.op){display:contents}.hd h1{grid-column:1/-1;font-size:min(4.7vw,30px);white-space:nowrap}.hd p{margin:0;font-size:14px}.op{margin:0;font-size:14px;gap:12px;flex-wrap:nowrap;justify-content:end}.op label{gap:6px;white-space:nowrap}.op input{width:clamp(56px,15vw,150px)}.ve button{min-height:32px;min-width:36px;padding:0 6px;margin-left:6px}#lb{min-height:32px;padding:0 8px}#sc{height:clamp(120px,calc(100vh - 240px),264px);margin:6px 0}}
 @media(max-width:350px){.lk svg{display:none}.lk :is(a,button){min-height:30px}.op{gap:6px!important}.op label,.ve{font-size:12px}#lb{padding:0 5px!important}.op input{width:44px!important}}
-@media(max-width:560px){.hd h1{font-size:4vw}.lk :is(a,button){padding-inline:5px;font-size:12px}.hd p{display:none}.op{grid-column:1/-1;justify-content:space-between}}
+@media(max-width:680px){.hd p{display:none}.op{grid-column:1/-1;justify-content:space-between}}
+@media(max-width:560px){.op{flex-wrap:wrap;gap:6px 12px}.op .ve{order:1}#lb{order:2}.op label{order:3;flex:1;margin-left:8px}.op input{flex:1;width:auto!important}#sc{height:clamp(112px,calc(100vh - 278px),264px)}.hd h1{font-size:4vw}.lk :is(a,button){padding-inline:5px;font-size:12px}.hd p{display:none}.op{grid-column:1/-1;justify-content:space-between}}
 </style>
 <header class="top"><div class="w"><div class="lk"><a href="https://github.com/MAJITRUE/ym2149-simulator"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4 1 8l3.500 4M11.500 4 15 8l-3.500 4M9.300 2.500 6.700 13.500"/></svg>GitHub</a><button id="la"></button></div>
-<div class="hd"><div><h1>YM2149<wbr>（AY-3-8910）<wbr>シミュレーター</h1><p>矩形波3音＋ノイズ1音</p></div><div class="op"><button id="lb" data-live aria-expanded="false" aria-controls="lg"></button><span class="ve" id="ve" role="group" aria-label="曲のバージョン">曲 <button data-v="2">v2</button><button data-v="1">v1</button></span><label>音量 <input type="range" id="mv" min="0" max="100" value="100"></label></div></div>
+<div class="hd"><div><h1>YM2149<wbr>（AY-3-8910）<wbr>シミュレーター</h1><p>矩形波3音＋ノイズ1音</p></div><div class="op"><button id="lb" data-live aria-expanded="false" aria-controls="lg"></button><span class="ve" id="ve" role="group" aria-label="曲のバージョン">曲 <button data-v="2">v2</button><button data-v="1">v1</button></span><span class="ve" role="group" aria-label="曲を鳴らすチップの数">チップ <span id="nc"><button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button></span></span><label>音量 <input type="range" id="mv" min="0" max="100" value="100"></label></div></div>
 <div class="sw"><div id="sl" role="group" aria-label="チャンネルの音を出す、消す"><button id="ma0"><i>A</i></button><button id="ma1"><i>B</i></button><button id="ma2"><i>C</i></button></div><canvas id="sc" role="img" aria-label="チャンネルA、B、Cと出力の波形と、鳴っている音を並べたピアノロール"></canvas></div>
 </div></header>
 <section id="lg" role="dialog" aria-labelledby="lh" hidden><div class="lt"><h2 id="lh">遅延 <output id="lo"></output></h2><button id="lx">閉じる</button></div>
@@ -159,7 +160,7 @@ pre{background:var(--scr);color:#d8efee;padding:16px;margin:0;overflow-x:auto;fo
 #ft h2{color:var(--ink)}.by{display:flex;flex-wrap:wrap;gap:0 16px;align-items:baseline;justify-content:space-between}.by a{font-size:14px;text-decoration:none;padding:8px 0}.by a:hover{text-decoration:underline}#log{margin-top:34px}#ft h3{margin:0 0 6px;font-size:16px;color:var(--ink)}#ft dl{margin:0;max-width:760px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 14px}#ft dt{font-variant-numeric:tabular-nums;color:var(--ink)}#ft dd{margin:0}#ft dd p{margin:0}#ft p{max-width:760px;margin:0 0 10px}footer a{color:inherit}footer pre{columns:auto;max-height:300px;overflow:auto;font-size:13px;margin-top:8px}footer summary{cursor:pointer;padding:10px 0}
 footer.w{padding-block:20px 40px;color:var(--sub);font-size:15px}
 </style>
-<section class="rg w"><h2>レジスタ</h2><p data-h="h0">音に関するレジスタは、この14個です。ビットを押すと、マイコンから書き込んだのと同じことになります。<br><i class="key" style="background:var(--go)"></i>1　<i class="key" style="background:var(--off)"></i>0　<i class="key" style="background:#1f6fd6"></i>手で1にした　<i class="key" style="box-shadow:inset 0 0 0 3px #1f6fd6;background:var(--off)"></i>手で0にした</p><div id="rg"></div>
+<section class="rg w"><h2>レジスタ</h2><p id="xn">曲は2つ以上のチップで鳴らしています。波形のA、B、Cとここに出るのは、1つ目のチップです。</p><p data-h="h0">音に関するレジスタは、この14個です。ビットを押すと、マイコンから書き込んだのと同じことになります。<br><i class="key" style="background:var(--go)"></i>1　<i class="key" style="background:var(--off)"></i>0　<i class="key" style="background:#1f6fd6"></i>手で1にした　<i class="key" style="box-shadow:inset 0 0 0 3px #1f6fd6;background:var(--off)"></i>手で0にした</p><div id="rg"></div>
 <div class="cp"><h2>今の音を書き込むコード</h2><button id="cp" data-live>コピー</button></div><pre id="cd"></pre>
 <details id="fl"><summary><span id="fn" data-live></span></summary><p data-h="h1">1秒に60回、<code>song_frame()</code>を呼ぶと鳴ります。</p><button id="fc" data-live>全部コピー</button><pre id="fp"></pre></details></section>
 <footer class="w" id="ft"><div class="by"><h2>共有とライセンス</h2><a href="https://x.com/nagakurage">X @nagakurage</a></div>
@@ -210,7 +211,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 音符などの記号の形は、VexFlowに入っているBravura（Steinberg、SIL Open Font License 1.1）です。</pre></details>
-<details><summary>BSD 3-Clause（音を作る部分、ym2149_audio）</summary><pre id="li"></pre></details><h2 id="log">更新履歴</h2><h3>2026/12/27</h3><dl><dt><time datetime="2026-12-27T03:43:05+09:00">03:43:05</time></dt><dd><p>譜面を開き直すと、「閉じる」に赤い枠が出るのを直しました</p></dd><dt><time datetime="2026-12-27T03:40:23+09:00">03:40:23</time></dt><dd><p>ページの右上にGitHubへのリンクを付けました</p></dd><dt><time datetime="2026-12-27T03:30:37+09:00">03:30:37</time></dt><dd><p>譜面を全画面で開くようにしました。開いたまま曲やv1・v2を切り替えられます</p></dd><dt><time datetime="2026-12-27T03:22:06+09:00">03:22:06</time></dt><dd><p>オリヅル便のクリア画面で、文字がはみ出すのを直しました</p></dd><dt><time datetime="2026-12-27T03:14:05+09:00">03:14:05</time></dt><dd><p>ソースコードをGitHubで公開しました</p><p>英語で表示できるようにしました。右上の「EN」で切り替わります</p><p>譜面のPDF、MIDI、MusicXMLを、だれでも保存できるようにしました</p></dd><dt><time datetime="2026-12-27T02:13:33+09:00">02:13:33</time></dt><dd><p>曲を譜面で見られるようにしました。鳴っている所に線が出ます</p><p>譜面をPDF、MIDI、MusicXMLにできるようにしました</p></dd><dt><time datetime="2026-12-27T01:55:11+09:00">01:55:11</time></dt><dd><p>チャンネルごとに、音を消せるようにしました。波形の左のA、B、Cを押すと切り替わります。「音の設定」には、ミュートとソロのボタンがあります</p><p>はじまりにもv2を作りました</p></dd><dt><time datetime="2026-12-27T01:46:14+09:00">01:46:14</time></dt><dd><p>v2の夜の回路を、途中でドラムと低音が減らないようにしました</p></dd><dt><time datetime="2026-12-27T01:42:38+09:00">01:42:38</time></dt><dd><p>ゲーム中に、流れている曲の名前を表示するようにしました</p></dd><dt><time datetime="2026-12-27T01:36:44+09:00">01:36:44</time></dt><dd><p>v2のダッシュを、v1とほぼ同じ速さにしました</p></dd><dt><time datetime="2026-12-27T01:29:06+09:00">01:29:06</time></dt><dd><p>v2の曲を作り直しました。多くの曲で伴奏とドラムの音数を増やし、ダッシュは速く、雪の夜は落ち着いた音にしました</p><p>v2の海は、メロディから新しい曲になりました</p></dd><dt><time datetime="2026-12-27T01:09:38+09:00">01:09:38</time></dt><dd><p>遅延の設定を付けました。Bluetoothイヤホンの音の遅れに、波形とピアノロールを合わせられます</p></dd><dt><time datetime="2026-12-27T01:04:44+09:00">01:04:44</time></dt><dd><p>曲のリズム、伴奏、鳴らし方を作り直して、v2にしました。前の鳴り方は、上の「v1」で聴けます</p><p>波形の下に、ピアノロールを付けました。効果音や、鍵盤で弾いた音も出ます</p></dd><dt><time datetime="2026-12-27T00:59:35+09:00">00:59:35</time></dt><dd><p>戦いのあとなどに、指を離してもスティックが倒れたままになることがあるのを直しました</p></dd><dt><time datetime="2026-12-27T00:47:27+09:00">00:47:27</time></dt><dd><p>アクションで、段差のふちで壁に埋まって動けなくなるのを直しました</p><p>ゲームパッドで遊べるようにしました。左スティックか十字キーで移動、下のボタンがA、右のボタンがB、LとRが低速、スタートが一時停止です</p></dd><dt><time datetime="2026-12-27T00:38:33+09:00">00:38:33</time></dt><dd><p>波形とレジスタの描画を軽くしました</p><p>ゲームの動きが、がたつきにくいようにしました</p><p>iPhoneで、ボタンを押したときに虫眼鏡が出にくいようにしました</p></dd></dl><h3>2026/12/26</h3><dl><dt><time datetime="2026-12-26T23:55:19+09:00">23:55:19</time></dt><dd><p>iPhoneで、スワイプやスティックから始めても音が鳴るようにしました</p><p>電話やほかのアプリに音を止められたあと、自動で鳴り直すようにしました</p></dd><dt><time datetime="2026-12-26T23:24:54+09:00">23:24:54</time></dt><dd><p>低い画面で、上に固定される部分を細くしました</p></dd><dt><time datetime="2026-12-26T23:21:54+09:00">23:21:54</time></dt><dd><p>RPGの「まもりのわおん」でも、曲が止まらないようにしました</p></dd><dt><time datetime="2026-12-26T23:20:02+09:00">23:20:02</time></dt><dd><p>オリヅル便で、輪や門をくぐったときに曲が止まらないようにしました。音も新しくしました</p><p>スマホで、曲やゲームのボタンが最初の画面に入るようにしました</p></dd><dt><time datetime="2026-12-26T23:17:11+09:00">23:17:11</time></dt><dd><p>iPhoneで、ゲームをコントローラーから始めると音が鳴らないことがあるのを直しました</p><p>更新履歴を付けました</p></dd><dt><time datetime="2026-12-26T23:11:27+09:00">23:11:27</time></dt><dd><p>レジスタで、手で変えたビットを青くしました。行ごとのリセットも付けました</p></dd><dt><time datetime="2026-12-26T23:08:31+09:00">23:08:31</time></dt><dd><p>3Dシューティング「オリヅル便」と、その曲3つを追加しました</p><p>弾幕とシューティングでも、絵の下にコントローラーを出すようにしました</p></dd><dt><time datetime="2026-12-26T22:58:21+09:00">22:58:21</time></dt><dd><p>重ねたコントローラーを、画面のいちばん下に寄せました</p></dd><dt><time datetime="2026-12-26T22:54:21+09:00">22:54:21</time></dt><dd><p>画面が小さいとき、コントローラーを絵に重ねて出すようにしました。ボタンで切り替えられます</p><p>シューティングを、画面のどこを指でなぞっても動くようにしました</p><p>レースのカーブで、道の先が画面の外に出ていたのを直しました</p></dd><dt><time datetime="2026-12-26T22:19:56+09:00">22:19:56</time></dt><dd><p>ソースコードが表示されないのを直しました</p></dd><dt><time datetime="2026-12-26T22:18:19+09:00">22:18:19</time></dt><dd><p>リンクを貼ったときの画像を、曲「宇宙」の波形に替えました</p></dd><dt><time datetime="2026-12-26T22:17:10+09:00">22:17:10</time></dt><dd><p>リンクを貼ったときの画像を付けました</p></dd><dt><time datetime="2026-12-26T22:14:25+09:00">22:14:25</time></dt><dd><p>弾幕、アクション、RPGの難しさと内容を見直しました。RPGは結末も変えました</p><p>アクションの描画を軽くしました</p></dd><dt><time datetime="2026-12-26T22:01:12+09:00">22:01:12</time></dt><dd><p>RPGで、本棚や町のものを調べられるようにしました</p><p>弾幕、アクション、RPGの不具合を直しました</p></dd><dt><time datetime="2026-12-26T21:58:47+09:00">21:58:47</time></dt><dd><p>処理が重いときも、曲のテンポが崩れにくいようにしました</p></dd><dt><time datetime="2026-12-26T21:49:54+09:00">21:49:54</time></dt><dd><p>ゲーム中は、ゲームだけの画面にしました</p></dd><dt><time datetime="2026-12-26T21:46:38+09:00">21:46:38</time></dt><dd><p>スマホで、鍵盤の上からでもスクロールできるようにしました</p></dd><dt><time datetime="2026-12-26T21:44:33+09:00">21:44:33</time></dt><dd><p>URLを自由に配ってよいことを書きました</p></dd><dt><time datetime="2026-12-26T21:43:52+09:00">21:43:52</time></dt><dd><p>ソースコードを公開し、自分で変えられるようにしました（MIT）</p><p>ゲーム中に、処理の重さを表示するようにしました</p></dd><dt><time datetime="2026-12-26T21:34:08+09:00">21:34:08</time></dt><dd><p>音量やゲームの記録を、localStorageに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:32:04+09:00">21:32:04</time></dt><dd><p>音量やゲームの記録を、クッキーに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:30:29+09:00">21:30:29</time></dt><dd><p>ゲームのアイコンを正方形にそろえました</p></dd><dt><time datetime="2026-12-26T21:29:53+09:00">21:29:53</time></dt><dd><p>ゲームにアイコンを付け、弾幕を先頭にしました</p></dd><dt><time datetime="2026-12-26T21:27:32+09:00">21:27:32</time></dt><dd><p>アクションの音符に縁を付けて、背景と見分けやすくしました</p></dd><dt><time datetime="2026-12-26T21:26:28+09:00">21:26:28</time></dt><dd><p>iPhoneで、長押しすると文字が選ばれるのを直しました</p></dd><dt><time datetime="2026-12-26T21:25:20+09:00">21:25:20</time></dt><dd><p>スマホ用のスティックを付けました</p></dd><dt><time datetime="2026-12-26T21:22:59+09:00">21:22:59</time></dt><dd><p>ゲームオーバーやステージクリアなどの短い曲を追加しました</p><p>音量を覚えるようにしました</p><p>iPhoneの消音スイッチが入っていても鳴るようにしました</p></dd><dt><time datetime="2026-12-26T21:17:31+09:00">21:17:31</time></dt><dd><p>弾幕のゲームを追加しました</p><p>アクションの曲を面ごとに分けました</p></dd><dt><time datetime="2026-12-26T21:06:06+09:00">21:06:06</time></dt><dd><p>アクション、シューティング、レース、RPGのゲームを追加しました</p><p>曲と効果音を増やしました</p><p>画面の上に、小さい鍵盤を固定しました</p></dd><dt><time datetime="2026-12-26T20:53:22+09:00">20:53:22</time></dt><dd><p>最初に公開した版です。鍵盤、11曲、効果音、波形の表示、レジスタの操作が入っています</p></dd></dl></footer>
+<details><summary>BSD 3-Clause（音を作る部分、ym2149_audio）</summary><pre id="li"></pre></details><h2 id="log">更新履歴</h2><h3>2026/12/27</h3><dl><dt><time datetime="2026-12-27T04:07:56+09:00">04:07:56</time></dt><dd><p>曲を2チップ、3チップでも鳴らせるようにしました。上の「チップ」で数を選べます。最初は3チップです</p><p>曲がステレオになりました</p><p>ピアノロールに、2つ目と3つ目のチップの音も出るようにしました</p><p>RPGの曲は、お話に合わせて1チップのままです</p></dd><dt><time datetime="2026-12-27T03:43:05+09:00">03:43:05</time></dt><dd><p>譜面を開き直すと、「閉じる」に赤い枠が出るのを直しました</p></dd><dt><time datetime="2026-12-27T03:40:23+09:00">03:40:23</time></dt><dd><p>ページの右上にGitHubへのリンクを付けました</p></dd><dt><time datetime="2026-12-27T03:30:37+09:00">03:30:37</time></dt><dd><p>譜面を全画面で開くようにしました。開いたまま曲やv1・v2を切り替えられます</p></dd><dt><time datetime="2026-12-27T03:22:06+09:00">03:22:06</time></dt><dd><p>オリヅル便のクリア画面で、文字がはみ出すのを直しました</p></dd><dt><time datetime="2026-12-27T03:14:05+09:00">03:14:05</time></dt><dd><p>ソースコードをGitHubで公開しました</p><p>英語で表示できるようにしました。右上の「EN」で切り替わります</p><p>譜面のPDF、MIDI、MusicXMLを、だれでも保存できるようにしました</p></dd><dt><time datetime="2026-12-27T02:13:33+09:00">02:13:33</time></dt><dd><p>曲を譜面で見られるようにしました。鳴っている所に線が出ます</p><p>譜面をPDF、MIDI、MusicXMLにできるようにしました</p></dd><dt><time datetime="2026-12-27T01:55:11+09:00">01:55:11</time></dt><dd><p>チャンネルごとに、音を消せるようにしました。波形の左のA、B、Cを押すと切り替わります。「音の設定」には、ミュートとソロのボタンがあります</p><p>はじまりにもv2を作りました</p></dd><dt><time datetime="2026-12-27T01:46:14+09:00">01:46:14</time></dt><dd><p>v2の夜の回路を、途中でドラムと低音が減らないようにしました</p></dd><dt><time datetime="2026-12-27T01:42:38+09:00">01:42:38</time></dt><dd><p>ゲーム中に、流れている曲の名前を表示するようにしました</p></dd><dt><time datetime="2026-12-27T01:36:44+09:00">01:36:44</time></dt><dd><p>v2のダッシュを、v1とほぼ同じ速さにしました</p></dd><dt><time datetime="2026-12-27T01:29:06+09:00">01:29:06</time></dt><dd><p>v2の曲を作り直しました。多くの曲で伴奏とドラムの音数を増やし、ダッシュは速く、雪の夜は落ち着いた音にしました</p><p>v2の海は、メロディから新しい曲になりました</p></dd><dt><time datetime="2026-12-27T01:09:38+09:00">01:09:38</time></dt><dd><p>遅延の設定を付けました。Bluetoothイヤホンの音の遅れに、波形とピアノロールを合わせられます</p></dd><dt><time datetime="2026-12-27T01:04:44+09:00">01:04:44</time></dt><dd><p>曲のリズム、伴奏、鳴らし方を作り直して、v2にしました。前の鳴り方は、上の「v1」で聴けます</p><p>波形の下に、ピアノロールを付けました。効果音や、鍵盤で弾いた音も出ます</p></dd><dt><time datetime="2026-12-27T00:59:35+09:00">00:59:35</time></dt><dd><p>戦いのあとなどに、指を離してもスティックが倒れたままになることがあるのを直しました</p></dd><dt><time datetime="2026-12-27T00:47:27+09:00">00:47:27</time></dt><dd><p>アクションで、段差のふちで壁に埋まって動けなくなるのを直しました</p><p>ゲームパッドで遊べるようにしました。左スティックか十字キーで移動、下のボタンがA、右のボタンがB、LとRが低速、スタートが一時停止です</p></dd><dt><time datetime="2026-12-27T00:38:33+09:00">00:38:33</time></dt><dd><p>波形とレジスタの描画を軽くしました</p><p>ゲームの動きが、がたつきにくいようにしました</p><p>iPhoneで、ボタンを押したときに虫眼鏡が出にくいようにしました</p></dd></dl><h3>2026/12/26</h3><dl><dt><time datetime="2026-12-26T23:55:19+09:00">23:55:19</time></dt><dd><p>iPhoneで、スワイプやスティックから始めても音が鳴るようにしました</p><p>電話やほかのアプリに音を止められたあと、自動で鳴り直すようにしました</p></dd><dt><time datetime="2026-12-26T23:24:54+09:00">23:24:54</time></dt><dd><p>低い画面で、上に固定される部分を細くしました</p></dd><dt><time datetime="2026-12-26T23:21:54+09:00">23:21:54</time></dt><dd><p>RPGの「まもりのわおん」でも、曲が止まらないようにしました</p></dd><dt><time datetime="2026-12-26T23:20:02+09:00">23:20:02</time></dt><dd><p>オリヅル便で、輪や門をくぐったときに曲が止まらないようにしました。音も新しくしました</p><p>スマホで、曲やゲームのボタンが最初の画面に入るようにしました</p></dd><dt><time datetime="2026-12-26T23:17:11+09:00">23:17:11</time></dt><dd><p>iPhoneで、ゲームをコントローラーから始めると音が鳴らないことがあるのを直しました</p><p>更新履歴を付けました</p></dd><dt><time datetime="2026-12-26T23:11:27+09:00">23:11:27</time></dt><dd><p>レジスタで、手で変えたビットを青くしました。行ごとのリセットも付けました</p></dd><dt><time datetime="2026-12-26T23:08:31+09:00">23:08:31</time></dt><dd><p>3Dシューティング「オリヅル便」と、その曲3つを追加しました</p><p>弾幕とシューティングでも、絵の下にコントローラーを出すようにしました</p></dd><dt><time datetime="2026-12-26T22:58:21+09:00">22:58:21</time></dt><dd><p>重ねたコントローラーを、画面のいちばん下に寄せました</p></dd><dt><time datetime="2026-12-26T22:54:21+09:00">22:54:21</time></dt><dd><p>画面が小さいとき、コントローラーを絵に重ねて出すようにしました。ボタンで切り替えられます</p><p>シューティングを、画面のどこを指でなぞっても動くようにしました</p><p>レースのカーブで、道の先が画面の外に出ていたのを直しました</p></dd><dt><time datetime="2026-12-26T22:19:56+09:00">22:19:56</time></dt><dd><p>ソースコードが表示されないのを直しました</p></dd><dt><time datetime="2026-12-26T22:18:19+09:00">22:18:19</time></dt><dd><p>リンクを貼ったときの画像を、曲「宇宙」の波形に替えました</p></dd><dt><time datetime="2026-12-26T22:17:10+09:00">22:17:10</time></dt><dd><p>リンクを貼ったときの画像を付けました</p></dd><dt><time datetime="2026-12-26T22:14:25+09:00">22:14:25</time></dt><dd><p>弾幕、アクション、RPGの難しさと内容を見直しました。RPGは結末も変えました</p><p>アクションの描画を軽くしました</p></dd><dt><time datetime="2026-12-26T22:01:12+09:00">22:01:12</time></dt><dd><p>RPGで、本棚や町のものを調べられるようにしました</p><p>弾幕、アクション、RPGの不具合を直しました</p></dd><dt><time datetime="2026-12-26T21:58:47+09:00">21:58:47</time></dt><dd><p>処理が重いときも、曲のテンポが崩れにくいようにしました</p></dd><dt><time datetime="2026-12-26T21:49:54+09:00">21:49:54</time></dt><dd><p>ゲーム中は、ゲームだけの画面にしました</p></dd><dt><time datetime="2026-12-26T21:46:38+09:00">21:46:38</time></dt><dd><p>スマホで、鍵盤の上からでもスクロールできるようにしました</p></dd><dt><time datetime="2026-12-26T21:44:33+09:00">21:44:33</time></dt><dd><p>URLを自由に配ってよいことを書きました</p></dd><dt><time datetime="2026-12-26T21:43:52+09:00">21:43:52</time></dt><dd><p>ソースコードを公開し、自分で変えられるようにしました（MIT）</p><p>ゲーム中に、処理の重さを表示するようにしました</p></dd><dt><time datetime="2026-12-26T21:34:08+09:00">21:34:08</time></dt><dd><p>音量やゲームの記録を、localStorageに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:32:04+09:00">21:32:04</time></dt><dd><p>音量やゲームの記録を、クッキーに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:30:29+09:00">21:30:29</time></dt><dd><p>ゲームのアイコンを正方形にそろえました</p></dd><dt><time datetime="2026-12-26T21:29:53+09:00">21:29:53</time></dt><dd><p>ゲームにアイコンを付け、弾幕を先頭にしました</p></dd><dt><time datetime="2026-12-26T21:27:32+09:00">21:27:32</time></dt><dd><p>アクションの音符に縁を付けて、背景と見分けやすくしました</p></dd><dt><time datetime="2026-12-26T21:26:28+09:00">21:26:28</time></dt><dd><p>iPhoneで、長押しすると文字が選ばれるのを直しました</p></dd><dt><time datetime="2026-12-26T21:25:20+09:00">21:25:20</time></dt><dd><p>スマホ用のスティックを付けました</p></dd><dt><time datetime="2026-12-26T21:22:59+09:00">21:22:59</time></dt><dd><p>ゲームオーバーやステージクリアなどの短い曲を追加しました</p><p>音量を覚えるようにしました</p><p>iPhoneの消音スイッチが入っていても鳴るようにしました</p></dd><dt><time datetime="2026-12-26T21:17:31+09:00">21:17:31</time></dt><dd><p>弾幕のゲームを追加しました</p><p>アクションの曲を面ごとに分けました</p></dd><dt><time datetime="2026-12-26T21:06:06+09:00">21:06:06</time></dt><dd><p>アクション、シューティング、レース、RPGのゲームを追加しました</p><p>曲と効果音を増やしました</p><p>画面の上に、小さい鍵盤を固定しました</p></dd><dt><time datetime="2026-12-26T20:53:22+09:00">20:53:22</time></dt><dd><p>最初に公開した版です。鍵盤、11曲、効果音、波形の表示、レジスタの操作が入っています</p></dd></dl></footer>
 <script id="core">
 /* SSG core. Ported to JavaScript from ym2149_audio.vhd (https://github.com/dnotq/ym2149_audio).
 Changed: one step here is 8 chip clocks; the limit on very high tones is removed.
@@ -270,7 +271,7 @@ const store={ways:['; SameSite=None; Secure; Partitioned','; SameSite=None; Secu
   for(const w of this.ways)try{document.cookie=`${k}=${encodeURIComponent(v)}; Path=/; Max-Age=31536000${w}`;if(this.ck(k)===v)return true}catch{}return false},
  del(k){try{localStorage.removeItem(k)}catch{}this.noCk(k)}};
 for(const k of['vol','action','shoot','race','danmaku','rpg','ori']){const v=store.get('ssg-'+k);if(v!==null)store.set('ssg-'+k,v)}
-const $=i=>document.getElementById(i),N='ABC',K=['var(--a)','var(--b)','var(--c)'],COL=['#ffd23f','#ff7d9c','#5bdcec','#f3f8f7'];
+const $=i=>document.getElementById(i),N='ABC',K=['var(--a)','var(--b)','var(--c)'],COL=['#ffd23f','#ff7d9c','#5bdcec','#f3f8f7'],XCOL=['#8fe08a','#b9a6ff'];
 const NAMES=['A 音程（下位）','A 音程（上位）','B 音程（下位）','B 音程（上位）','C 音程（下位）','C 音程（上位）','ノイズの粗さ','ミキサー（0で鳴る）','A 音量','B 音量','C 音量','エンベロープ長さ（下位）','エンベロープ長さ（上位）','エンベロープの形'];
 const CLK=2e6;
 const chip=makeChip(),R=chip.R,MASK=chip.MASK,S=[0,0,0],DV=DAC.map(v=>v/4095);let cap=null;
@@ -292,19 +293,26 @@ const dirtyCard=k=>OWN[k].some(([a,m])=>oM[a]&m);
 function reset(k){for(const[a,m]of OWN[k])oM[a]&=~m;if(cur){flush();if(k===4&&!fx?.env)chip.write(13,mg(13))}else for(const[a]of OWN[k])wr(a,mg(a))}
 let trig=false;
 function wr(a,v){if(cap)return cap(a,v);if(dem){sh[a]=v&MASK[a];if(a===13)trig=true}else{chip.write(a,v);dirty=true}}
+let capx=null;
 function demo(fn){dem=true;trig=false;const e=fn();dem=false;return e}
 const tp=i=>(R[i*2]|R[i*2+1]<<8)||1,epv=()=>(R[11]|R[12]<<8)||1;
 // ---- render + scope ring ----
-const LEN=65536,ring=[0,1,2].map(()=>new Float32Array(LEN));let rp=0,sr=44100,acc=0,fr=0;
+const LEN=65536,ring=[0,1,2,3].map(()=>new Float32Array(LEN));let rp=0,sr=44100,acc=0,fr=0;
 // low-pass filter from the chip's 250 kHz steps down to the sound card's rate
 const TAPS=160,PH=64,MB=new Float32Array(256);let mb=0,H=null;
 function filter(){const fc=Math.min(18500,sr*.42)/(CLK/8);H=[];for(let p=0;p<=PH;p++){const h=new Float32Array(TAPS);let sum=0;for(let k=0;k<TAPS;k++){const x=k+p/PH-TAPS/2,w=(k+p/PH)/TAPS;h[k]=(x?Math.sin(2*Math.PI*fc*x)/(Math.PI*x):2*fc)*(.42-.5*Math.cos(2*Math.PI*w)+.08*Math.cos(4*Math.PI*w));sum+=h[k]}for(let k=0;k<TAPS;k++)h[k]/=sum;H.push(h)}}
 // channels that are left out of the output. The chip and its registers go on as before
 const mu=[false,false,false],MG=[1,1,1];
-function sample(){acc+=CLK/8/sr;let n=0;S[0]=S[1]=S[2]=0;while(acc>=1){acc--;chip.step();let m=0;for(let i=0;i<3;i++){const v=DV[chip.level(i)];S[i]+=v;m+=v*MG[i]}mb=mb+1&255;MB[mb]=m;n++}
- if(n)for(let i=0;i<3;i++)S[i]/=n;for(let i=0;i<3;i++)ring[i][rp]=S[i];rp=(rp+1)%LEN;
+// chips 2 and 3 play along with songs that are written for more chips (song.K = how many). XG: which of their channels are heard
+// PAN: where each channel of each chip is, from 0 (left) to 1 (right). OR: the right side of the last sample; sample() gives the left
+const xc=[makeChip(),makeChip()],XG=[[1,1,1],[1,1,1]],PAN=[[.5,.3,.5],[.68,.78,.5],[.14,.86,.36]],MID=[.5,.5,.5],MR=new Float32Array(256);let OR=0;
+function sample(){acc+=CLK/8/sr;let n=0,x=0;S[0]=S[1]=S[2]=0;const K=song?.K||0,P=K&&(fx||held.length?MID:PAN[0]),g=K&&song.gain*2;
+ while(acc>=1){acc--;chip.step();let m=0,l=0,r=0;for(let i=0;i<3;i++){const v=DV[chip.level(i)];S[i]+=v;const w=v*MG[i];m+=w;if(K){l+=w*(1-P[i]);r+=w*P[i]}}
+  mb=mb+1&255;if(K){for(let k=1;k<K;k++){const c=xc[k-1],G=XG[k-1],p=PAN[k];c.step();for(let i=0;i<3;i++){const w=DV[c.level(i)]*G[i];x+=w;l+=w*(1-p[i]);r+=w*p[i]}}MB[mb]=l*g;MR[mb]=r*g}else MB[mb]=MR[mb]=m;n++}
+ if(n){for(let i=0;i<3;i++)S[i]/=n;x/=n}for(let i=0;i<3;i++)ring[i][rp]=S[i];ring[3][rp]=x;rp=(rp+1)%LEN;
  if((fr+=60/sr)>=1){fr--;frame();if(run)note()}
- if(!H)return 0;const h=H[Math.round(acc*PH)];let y=0;for(let k=0;k<TAPS;k++)y+=h[k]*MB[mb-k&255];return y}
+ if(!H)return 0;const h=H[Math.round(acc*PH)];let y=0;for(let k=0;k<TAPS;k++)y+=h[k]*MB[mb-k&255];
+ if(K){let z=0;for(let k=0;k<TAPS;k++)z+=h[k]*MR[mb-k&255];OR=z}else OR=y;return y}
 // ---- English: the page is written in Japanese; EN has the English for each text, EH for paragraphs with tags in them ----
 // Songs, effects and games keep their Japanese names as keys everywhere in the code. tl(text) gives what is shown
 const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simulator",
@@ -469,6 +477,9 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "三つの声と、ひとつのノイズ":"Three voices and one noise",
 "ゲームオーバー ":"Game Over",
 "クリア！":"Clear!",
+"チップ":"Chips",
+"曲を鳴らすチップの数":"Number of chips that play the songs",
+"曲は2つ以上のチップで鳴らしています。波形のA、B、Cとここに出るのは、1つ目のチップです。":"The songs are played by more than one chip. The waveforms A, B and C and these registers belong to the first one.",
 "ここまで":"Game Over",
 "おしまい":"The End",
 "手紙は、とどきました":"The letter has arrived"},
@@ -644,6 +655,87 @@ function song2(s){const q=ARR[s.n],z=q.tune||s,bar=z.bar||16,ch=chords(z,bar),le
  fn.F=F;fn.once=s.once;
  // step to frame and back, to change the version in the middle of a song
  fn.at=t=>{const i=Math.floor(t);return Math.round(at(i)+(t-i)*G[i%4])};fn.st=f=>{const g=f%S,i=g<cu[1]?0:g<cu[2]?1:g<cu[3]?2:3;return Math.floor(f/S)*4+i+(g-cu[i])/G[i]};fn.steps=len;fn.sc={bar,len,tr,G,d:drum};return fn}
+// ---- the same songs for two or three chips. Chip 1 plays v2 without its drums; chips 2 and 3 add parts ----
+// g: loudness with two and three chips, so that they are as loud as one
+// h: second voice under the tune [voice, loudness], hs: in which 4 bars. f: answers while the tune holds a note [voice, loudness, 16ths for each note]
+// o: what chip 2's B plays between the answers
+// p: chords [loudness, rhythm]. d: the tune once more (det: slightly out of tune, oct: above, low: below), ds: in which 4 bars. e: chip 2's C where there are no drums
+const X6={
+'はじまり':{g:[0.935,0.9],h:['soft',12],f:['pluck',11,2],p:[9,'1'],d:['det',11]},
+'電源オン':{g:[0.882,0.811],h:['brass',12],f:['pluck',11,2],p:[10,'1'],d:['oct',10]},
+'草原':{g:[0.877,0.827],h:['whistle',12],f:['pluck',11,2],p:[9,'1'],d:['oct',9]},
+'お店':{g:[0.848,0.825],h:['stac',12],f:['stac',12,2],p:[9,'1..1..1.'],d:['oct',10]},
+'海':{g:[0.961,0.88],h:['deep',10],f:['drop',9,2],p:[9,'1'],d:['det',9],e:['8.......5.......','drop',7]},
+'ダンジョン':{g:[0.952,0.857],h:['still',10],hs:'...x',f:['pluck',7,2],p:[9,'1'],d:['low',9]},
+'ボス戦':{g:[0.861,0.821],o:['8.5.8.3.','short',10],h:['brass',12],f:['short',12,1],p:[11,'1.1.1.1.'],d:['det',12]},
+'宇宙':{g:[0.874,0.803],h:['lead',12],f:['short',11,1],p:[10,'1'],d:['det',12]},
+'雪の夜':{g:[0.979,0.941],h:['still',9],hs:'...x',f:['bell',7,2],p:[8,'1'],d:['oct',5],ds:'...x',e:['........8.......','bell',6]},
+'レース':{g:[0.849,0.803],o:['8.5.3.5.','short',9],h:['brass',12],f:['short',12,1],p:[11,'.1.1.1.1'],d:['oct',11]},
+'ダッシュ':{g:[0.888,0.839],o:['8.5.3.5.','short',10],h:['pop',12],f:['pluck',11,1],p:[10,'..1...1.'],d:['det',12]},
+'地下':{g:[0.868,0.841],o:['..8...5.','stac',10],h:['stac',12],f:['stac',12,2],p:[10,'1..1..1.'],d:['low',12]},
+'空':{g:[0.864,0.817],h:['sing',12],f:['short',11,1],p:[10,'1'],d:['oct',10]},
+'空の便':{g:[0.86,0.778],h:['brass',12],f:['pluck',11,2],p:[10,'1'],d:['det',12]},
+'夜の海':{g:[0.96,0.921],h:['soft',10],f:['drop',9,2],p:[9,'1'],d:['det',9]},
+'大あらし':{g:[0.89,0.835],o:['8.5.8.3.','short',10],h:['brass',12],f:['short',12,1],p:[11,'1.1.1.1.'],d:['det',12]},
+'夜の回路':{g:[0.861,0.783],h:['sing',12],f:['pluck',11,1],p:[10,'1'],d:['det',11]},
+'矩形少女':{g:[0.884,0.815],o:['8.5.3.5.','short',9],h:['lead',12],f:['short',11,1],p:[10,'1'],d:['oct',10]},
+'町の午後':{g:[0.898,0.854],h:['soft',12],f:['pluck',10,2],p:[9,'1'],d:['det',10]},
+'遠足':{g:[0.883,0.879],h:['whistle',12],f:['pluck',11,2],p:[9,'1...1...'],d:['oct',9]},
+'へんなやつ':{g:[0.901,0.863],h:['slide',12],f:['stac',12,2],p:[10,'..1...1.'],d:['low',12]},
+'エンディング':{g:[0.841,0.752],h:['brass',12],hs:'.xxx',f:['pluck',11,2],p:[10,'1'],d:['oct',10]},
+'ステージクリア':{g:[0.806,0.721],h:['brass',12],hs:'xxxx',f:['pluck',11,1],p:[11,'1'],d:['oct',11],ds:'xxxx'},
+'ボスげきは':{g:[0.829,0.745],h:['brass',12],hs:'xxxx',f:['pluck',11,1],p:[11,'1'],d:['oct',11],ds:'xxxx'},
+'しょうり':{g:[0.825,0.721],h:['brass',12],hs:'xxxx',f:['pluck',11,1],p:[11,'1'],d:['oct',11],ds:'xxxx'},
+'ゲームオーバー':{g:[0.961,0.917],h:['soft',9],hs:'xxxx',f:['pluck',7,2],p:[9,'1'],d:['low',8],ds:'xxxx'}};
+let chipNo=0;
+function xw(k,a,v){if(cap){capx?.(k,a,v&MASK[a]);return}xc[k].write(a,v)}
+const xput=(a,v)=>chipNo?xw(chipNo-1,a,v):wr(a,v),xtone=(i,m)=>{const p=Math.max(1,Math.min(4095,per(m)));xput(i*2,p&255);xput(i*2+1,p>>8)};
+function song6(s,K){const q=ARR[s.n],x=X6[s.n],z=q.tune||s,two=PLAY.get(s.n)[2],{bar,len:L1,tr:[A,B,C],d:drum}=two.sc,F1=two.F;
+ // songs of 8 bars go round twice, so that the second time can be fuller
+ const P=s.once||L1/bar>8?1:2,len=L1*P,F=F1*P,ch=chords(z,bar),at=t=>Math.floor(t/L1)*F1+two.at(t%L1),sec=t=>Math.floor(t/bar/4)%4;
+ const pcs=t=>{const[r,th,sv]=ch[t%L1];return sv?[r,r+th,r+7,r+sv]:[r,r+th,r+7]},inCh=(t,n)=>pcs(t).some(p=>((n-p)%12+12)%12===0),clash=(a,b)=>[1,2,11,13].includes(Math.abs(a-b)),mel=t=>A[t%L1];
+ const start=t=>{const m=mel(t);return m?Math.floor(t/L1)*L1+m[1]:t};
+ const has=(o,d,t)=>(o||d)[sec(t)]==='x';
+ // second voice: the nearest note of the chord at least a third below the tune
+ const H=[];for(let t=0,e=null;t<len;t++){const m=mel(t);if(!m||!has(x.hs,'.x.x',t)){e=null;continue}if(!e||start(t)===t||t%bar===0&&!inCh(t,e[0])){let n=m[0]-3;while(!inCh(t,n)||clash(n,m[0]))n--;e=[n,t,start(t)+m[2]-t]}H[t]=e}
+ // the tune again
+ const D=[];const[dk,dv]=x.d,dm=new Map();for(let t=0;t<len;t++){const m=mel(t);if(!m||!has(x.ds,'..xx',t))continue;const k=start(t);if(!dm.has(k))dm.set(k,[m[0]+({det:.07,oct:12,low:-12}[dk]),k,m[2]]);D[t]=dm.get(k)}
+ // answers: where the tune holds or rests, notes of the chord run up above it and turn round
+ const E=[],u=x.f[2];for(let t=0;t<len;){const m=mel(t),b=start(t);let n=1;while(t+n<len&&(m?mel(t+n)===m&&start(t+n)===b:!mel(t+n)))n++;
+  const from=t+(m?2:0);if(n>=(m?4:2)){const lo=m?m[0]:72,up=lo<80;let c=up?lo+2:lo-3,dir=up?1:-1,i=0;for(let k=from;k+u<=t+n&&i<8;k+=u,i++){c+=dir;let g=0;while((!inCh(k,c)||m&&clash(c,m[0])||c===lo)&&g++<14)c+=dir;const e=[c,k,u];for(let j=0;j<u;j++)E[k+j]=e;if(i===3)dir=-dir}}t+=n}
+ // chords: two notes that move as little as possible from chord to chord
+ const p1=[],p2=[],pr=x.p[1],pu=bar/pr.length;let a0=55,b0=62,e1=null,e2=null,was=null;for(let t=0;t<len;t++){const c=ch[t%L1],k=c.join(),hold=pr==='1',on=hold?k!==was||t%(bar*2)===0:t%pu===0&&pr[Math.floor(t%bar/pu)]==='1';
+  if(k!==was){const w=pcs(t),pick=w.length>3?[w[1],w[3]]:[w[1],w[2]],near=(p,o,lo,hi)=>{let r=null;for(let n=lo;n<=hi;n++)if(((n-p)%12+12)%12===0&&(r===null||Math.abs(n-o)<Math.abs(r-o)))r=n;return r};a0=near(pick[0],a0,51,64);b0=near(pick[1],b0,55,69)}
+  if(on){let n=1;if(hold)while(t+n<len&&ch[(t+n)%L1].join()===k&&(t+n)%(bar*2))n++;else n=pu;e1=[a0,t,n];e2=[b0,t,n]}else if(!hold&&t%pu===0)e1=e2=null;was=k;p1[t]=e1;p2[t]=e2}
+ const beats=[];for(let b=0;b<len/bar;b++)beats.push(drum(b%(L1/bar))||'');const noDrum=beats.every(b=>!b);
+ // chip 2's C without drums: single high notes
+ const G=[];if(noDrum&&x.e)for(let t=0,e=null;t<len;t++){const v=bar/x.e[0].length;if(t%v===0){const c=x.e[0][t%bar/v];if(c==='.'){if(e&&t-e[1]>=8)e=null}else{const[r,th]=ch[t%L1];let n=84+(((r+(c==='5'?7:0))-84)%12+12)%12;const m=mel(t);if(m&&clash(n%12,m[0]%12))e=null;else e=[n,t,8]}}G[t]=e}
+ if(x.o)for(let t=0;t<len;t++){const v=bar/x.o[0].length;if(t%v)continue;const c=x.o[0][t%bar/v];if(c==='.')continue;let free=true;for(let j=0;j<v*2&&t+j<len;j++)if(E[t+j])free=false;if(!free)continue;const[r,th]=ch[t%L1],n=72+((r-72)%12+12)%12+({3:th,5:7,8:12}[c])-12*(r>7),m=mel(t);if(m&&clash(n,m[0]))continue;const e=[n,t,v*2];e.o=1;for(let j=0;j<v*2&&t+j<len;j++)E[t+j]=e}
+ const cu=t=>at(t);
+ const say=(i,e,voice,vol,f,o={})=>{if(!e){xput(8+i,0);return 0}const s0=cu(e[1]),d=(e[1]+e[2]>=len?F:cu(e[1]+e[2]))-s0,age=f-s0,left=d-age;
+  if(voice==='saw'||voice==='tri'){xtone(i,e[0]);const p=Math.max(1,Math.round(CLK/256/(440*2**((e[0]-69)/12))/(voice==='tri'?2:1)));xput(11,p&255);xput(12,p>>8);if(!age)xput(13,voice==='tri'?10:8);xput(8+i,left<=2?0:16);return 1<<i}
+  const[dv,dp]=voice==='pad'?[(age<9?(9-age)/2|0:0)+(left<7?(7-left)/1.5|0:0),0]:VOICE[voice](age,left,d);let n=e[0]+dp;if(e[3])n+=e[3][(age>>1)%e[3].length];xtone(i,n);xput(8+i,Math.max(0,vol-dv|0));return 0};
+ const lift=(e,t)=>e&&[e[0],Math.floor(t/L1)*L1+e[1],e[2],e[3]];
+ const fn=f=>{if(s.once&&f>=F)return 1;f%=F;const p=Math.floor(f/F1),st=p*L1+Math.min(L1-1,Math.floor(two.st(f%F1)+1e-6)),m1=st%L1;
+  chipNo=0;let mix=0x38;mix|=say(0,lift(A[m1],st),q.v,q.av||13,f);mix|=say(1,lift(B[m1],st),q.bv[0],q.bv[1],f);mix|=say(2,lift(C[m1],st),q.cv[0],q.cv[1],f);xput(7,mix);
+  chipNo=1;mix=0x38;say(0,H[st],x.h[0],x.h[1],f);
+  // with two chips, chip 2's B holds a note of the chord while there is nothing to answer
+  if(E[st])E[st].o?say(1,E[st],x.o[1],x.o[2],f):say(1,E[st],x.f[0],x.f[1],f);else if(K===2)say(1,p1[st]&&[p1[st][0]+(p1[st][0]<56?12:0),p1[st][1],p1[st][2]],pr==='1'?'pad':'short',x.p[0],f);else xput(9,0);
+  if(noDrum)say(2,G[st],x.e?x.e[1]:'pluck',x.e?x.e[2]:0,f);else{
+   const bi=Math.floor(st/bar),W=beats[bi],w=bar/W.length,j=Math.floor(st%bar/w),c=W[j],a=f-cu(bi*bar+j*w);let v=0;
+   if(c==='k'&&a<9){v=15-a;if(a<1){mix=mix&~32;xput(6,12)}xtone(2,a<5?57-a*6:30-(a-5))}
+   else if((c==='t'||c==='T')&&a<10){v=15-a;xtone(2,(c==='t'?62:55)-a*1.6)}
+   else if(c==='s'&&a<10){v=15-1.5*a|0;mix&=~32;if(a>1)mix|=4;else xtone(2,55-a*4);xput(6,8+(a>>1))}
+   else if(c==='r'&&a<6){v=12-2*a;mix=mix&~32|4;xput(6,7+a)}
+   else if(c==='h'&&a<4){v=(j%2?9:10)-3*a;mix=mix&~32|4;xput(6,1)}
+   else if(c==='o'&&a<12){v=10-(a*.8|0);mix=mix&~32|4;xput(6,2)}
+   xput(10,Math.max(0,v));
+   // a cymbal at the start of every 8 bars, where chip 2's B is free
+   const ca=f-cu(Math.floor(st/bar/8)*bar*8);if(!s.once&&ca<26&&!E[st]&&/s/.test(W)){mix=mix&~16|2;if(!v||c==='k'&&a>0)xput(6,3);xput(9,11-(ca/2.6|0))}}
+  xput(7,mix);
+  if(K<3)return;
+  chipNo=2;say(0,p1[st],pr==='1'?'pad':'short',x.p[0],f);say(1,p2[st],pr==='1'?'pad':'short',x.p[0],f);say(2,D[st],q.v==='oct'?'sing':q.v,dv,f);xput(7,0x38)};
+ fn.F=F;fn.once=s.once;fn.K=K;fn.gain=x.g[K-2];fn.base=two;return fn}
 const DEMO=[
 ['レーザー',()=>{wr(7,0x3e);wr(9,0);wr(10,0)},f=>{if(f>24)return 1;tone(0,100-f*2.4);wr(8,15-(f>>1))}],
 ['爆発',()=>{wr(7,0x37);wr(6,24);wr(8,16);wr(9,0);wr(10,0);wr(11,0x40);wr(12,0x2f);wr(13,0)},f=>{wr(6,Math.min(31,14+(f>>2)));return f>110}],
@@ -670,9 +762,20 @@ const DEMO=[
 ['ベル',()=>{[84,91,96].forEach((m,i)=>{tone(i,m);wr(8+i,16)});wr(7,0x38);wr(11,0);wr(12,0x30);wr(13,0)}],
 ['ノコギリ波',()=>{wr(7,0x3f);wr(8,16);wr(9,0);wr(10,0);wr(11,71);wr(12,0);wr(13,12)}]];
 const SFX=DEMO.map(d=>d[0]);
-let rec=false,ver=store.get('ssg-ver')==='1'?1:2;const PLAY=new Map(SONGS.map(s=>[s.n,[0,s.f?s.f():songFrame(s),song2(s)]]));
-for(const s of SONGS)DEMO.push([s.n,()=>{},PLAY.get(s.n)[ver]]);
-function setVer(v){if(v===ver)return;ver=v;store.set('ssg-ver',v);for(const d of DEMO){const p=PLAY.get(d[0]);if(!p||!p[2])continue;const o=d[2];d[2]=p[v];const go=i=>o.steps===d[2].steps?d[2].at(o.st(i%o.F)):0;if(song===o){song=d[2];sf=go(sf)}if(coming.fn===o)coming={fn:d[2],i:go(coming.i),at:coming.at}}fresh=2;shown='';full();verUi()}
+let rec=false,ver=store.get('ssg-ver')==='1'?1:2,nc=+store.get('ssg-chips')||3;const PLAY=new Map(SONGS.map(s=>[s.n,[0,s.f?s.f():songFrame(s),song2(s)]]));
+if(![1,2,3].includes(nc))nc=3;
+for(const[n,p]of PLAY)p[1].sn=p[2].sn=n;
+// the version of a song to play now. v1 is for one chip; so is the role-playing game, whose story is about three voices and one noise (one)
+let one=false;const chipsNow=()=>ver===1||one?1:nc;
+function songFn(n){const p=PLAY.get(n),K=chipsNow();if(!p)return;if(K<2)return p[ver];return p[K+1]??=Object.assign(song6(SONGS.find(s=>s.n===n),K),{sn:n})}
+for(const s of SONGS)DEMO.push(Object.defineProperty([s.n,()=>{}],2,{get:()=>songFn(s.n)}));
+// changes the version in the middle of a song, at the same place of the tune
+function remap(){const base=o=>o.base||o,go=(o,q,i)=>{const a=base(o),b=base(q);return a.steps===b.steps?Math.floor(i%o.F/a.F)%Math.round(q.F/b.F)*b.F+b.at(a.st(i%a.F)):0};
+ if(song?.sn){const o=song;song=songFn(o.sn);if(song!==o)sf=go(o,song,sf)}
+ if(coming.fn?.sn){const o=coming.fn,q=songFn(o.sn);if(q!==o)coming={fn:q,i:go(o,q,coming.i),at:coming.at}}
+ fresh=2;shown='';full();verUi();dirty=true}
+function setVer(v){if(v===ver)return;ver=v;store.set('ssg-ver',v);remap()}
+function setChips(k){if(k===chipsNow())return;nc=k;store.set('ssg-chips',k);if(k>1&&ver===1){ver=2;store.set('ssg-ver',2)}remap()}
 function frame(){if(!song)return;const end=demo(()=>song(sf++)),env=fx?.env;stepFx();
  if(end){oM.fill(0);for(let i=8;i<11;i++)sh[i]=0;sh[7]=0x38}
  flush();if(kOwn()){}else if(fx?.env){if(fx.trig)chip.write(13,fx.r[13])}else if(trig||env)chip.write(13,mg(13));
@@ -725,12 +828,12 @@ function media(go){try{if(navigator.audioSession)navigator.audioSession.type='pl
  if(!IOS)return;if(!go){quietTag?.pause();return}
  if(!quietTag){const n=160000,u=new Uint8Array(44+n).fill(128),d=new DataView(u.buffer),w=(o,s)=>[...s].forEach((c,i)=>u[o+i]=c.charCodeAt(0));w(0,'RIFF');d.setUint32(4,36+n,true);w(8,'WAVEfmt ');d.setUint32(16,16,true);d.setUint16(20,1,true);d.setUint16(22,1,true);d.setUint32(24,8000,true);d.setUint32(28,8000,true);d.setUint16(32,1,true);d.setUint16(34,8,true);w(36,'data');d.setUint32(40,n,true);let t='';for(const c of u)t+=String.fromCharCode(c);quietTag=document.createElement('audio');quietTag.loop=true;quietTag.setAttribute('playsinline','');quietTag.src='data:audio/wav;base64,'+btoa(t)}
  if(quietTag.paused)quietTag.play().catch(()=>{})}
-let ac,node,run=false;let dc=0,px=0;
+let ac,node,run=false;let dc=0,px=0,dr=0,pz=0;
 // LEAD: how far ahead the sound is prepared; it grows by itself on a device that stalls for longer
 const BLK=512,live=new Set();let next=0,LEAD=.07;
 function pump(){if(!run||!ac||ac.state!=='running')return;const a0=performance.now(),t=ac.currentTime,lead=document.hidden?2.5:LEAD;
  if(next<t+.004){if(next){PF.cut++;LEAD=Math.min(.22,LEAD+.03)}next=t+.02}
- let n=0;while(next<t+lead&&n++<260){const b=ac.createBuffer(1,BLK,sr),L=b.getChannelData(0),g=(+$('mv').value/100)**2*.9;for(let i=0;i<BLK;i++){const x=run?sample()/3:0;dc=x-px+.9995*dc;px=x;L[i]=dc*g}
+ let n=0;while(next<t+lead&&n++<260){const b=ac.createBuffer(2,BLK,sr),L=b.getChannelData(0),R2=b.getChannelData(1),g=(+$('mv').value/100)**2*.9;for(let i=0;i<BLK;i++){const x=run?sample()/3:0;dc=x-px+.9995*dc;px=x;L[i]=dc*g;const z=run?OR/3:0;dr=z-pz+.9995*dr;pz=z;R2[i]=dr*g}
   const q=ac.createBufferSource();q.buffer=b;q.connect(node);q.start(next);live.add(q);q.onended=()=>live.delete(q);next+=BLK/sr}
  PF.au+=performance.now()-a0}
 function hush(){for(const q of live)try{q.stop()}catch{}live.clear();next=0}
@@ -755,7 +858,7 @@ function pw(){const b=$('pw'),t=tl(run?'音を止める':'音を出す');b.inner
 $('pw').onclick=$('sp2').onclick=()=>run&&lost()?on():run?stop():play();
 // ---- build UI ----
 const row=(id,a)=>{$(id).innerHTML=a.map(n=>`<button data-d="${n}">${n}</button>`).join('');$(id).onclick=e=>{const d=e.target.dataset.d;if(!d)return;if(run&&cur===d&&!lost())stop();else if(run&&cur===d)on();else if(run&&song?.F&&SFX.includes(d)){if(fx?.n===d&&fx.life===Infinity){const e=fx.env;fx=null;flush();if(e)chip.write(13,mg(13))}else startFx(d)}else{gag=0;load(d);on()}}};
-const verUi=()=>{for(const b of document.querySelectorAll('.ve button'))b.setAttribute('aria-pressed',+b.dataset.v===ver)};for(const q of document.querySelectorAll('.ve'))q.onclick=e=>{const v=+e.target.dataset.v;if(v)setVer(v)};verUi();
+const verUi=()=>{for(const b of document.querySelectorAll('.ve button'))b.setAttribute('aria-pressed',+b.dataset.v===ver);for(const b of $('nc').children)b.setAttribute('aria-pressed',+b.dataset.k===chipsNow());$('xn').hidden=chipsNow()<2};$('nc').onclick=e=>{const k=+e.target.dataset.k;if(k)setChips(k)};for(const q of document.querySelectorAll('.ve'))q.onclick=e=>{const v=+e.target.dataset.v;if(v)setVer(v)};verUi();
 row('d1',SONGS.map(s=>s.n));row('d2',SFX.filter(n=>n!=='文字'));for(const i of['d1','d2','d3'])$(i).addEventListener('wheel',e=>{const t=e.currentTarget;const m=t.scrollWidth-t.clientWidth;if(m>1&&!e.deltaX&&!e.shiftKey&&(e.deltaY>0?t.scrollLeft<m-1:t.scrollLeft>0)){t.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});const DB=[...document.querySelectorAll('#d1 button,#d2 button')];
 $('ch').innerHTML=[0,1,2].map(i=>`<div class="cd" style="--k:${K[i]}"><h2>チャンネル${N[i]} <output id="f${i}"></output><button class="rs" data-k="${i}">リセット</button></h2>
 <label class="r"><span>音程</span><input type="range" id="t${i}" min="0" max="1000"></label>
@@ -783,7 +886,7 @@ const copy=(id,fn)=>{const t=()=>tl(id==='cp'?'コピー':'全部コピー');$(i
 copy('cp',()=>code());copy('fc',()=>songCode(last));
 // ---- whole song as code: only the registers that change, frame by frame ----
 function record(n){rec=true;const d=DEMO.find(x=>x[0]===n),fr=[],reg=Array(14).fill(-1);let now;cap=(a,v)=>{v&=chip.MASK[a];if(a===13)now.set(13,v);else if(reg[a]!==v)now.set(a,v);else now.delete(a);nx[a]=v};let nx=reg.slice();
- const f=d[2],N=f?f.F||600:1;for(let i=0;i<N;i++){now=new Map();nx=reg.slice();if(!i&&(f?.F))for(const a of[0,1,2,3,4,5,6,7,8,9,10,11,12])cap(a,a===7?0x38:0);if(!i)d[1]();const end=f&&f(i);if(end){now=new Map();for(const a of[8,9,10])cap(a,0)}
+ const f=d[2]?.base||d[2],N=f?f.F||600:1;for(let i=0;i<N;i++){now=new Map();nx=reg.slice();if(!i&&(f?.F))for(const a of[0,1,2,3,4,5,6,7,8,9,10,11,12])cap(a,a===7?0x38:0);if(!i)d[1]();const end=f&&f(i);if(end){now=new Map();for(const a of[8,9,10])cap(a,0)}
   fr.push([...now].sort((x,y)=>x[0]-y[0]));for(let a=0;a<14;a++)reg[a]=nx[a];if(end)break}cap=null;rec=false;return{fr,loop:!!f?.F&&!f.once}}
 function songCode(n){const{fr,loop}=record(n),L=fr.map(w=>[w.length,...w.flat()].map(v=>'0x'+hx(v)).join(',')+','),by=fr.reduce((a,w)=>a+1+2*w.length,1);
  const e=lang==='en';return `// ${e?tl(n):n}  ${(fr.length/60).toFixed(1)}${e?' s, ':'秒、'}${by}${e?' bytes':'バイト'}
@@ -828,7 +931,8 @@ function ui(){dirty=false;if(see.set||!run){for(const b of RB)b.disabled=!dirtyC
 // ---- mute and solo: solo is the state in which the other two are muted. In a game all three always sound ----
 const alone=i=>!mu[i]&&mu.every((m,k)=>m||k===i);
 function setMute(a){for(let i=0;i<3;i++)mu[i]=a[i];muUi()}
-function muUi(){for(let i=0;i<3;i++){MG[i]=game||!mu[i]?1:0;pr($('mm'+i),mu[i]);pr($('ms'+i),alone(i));pr($('ma'+i),!mu[i]);$('ma'+i).title=lang==='en'?`Turn channel ${N[i]} ${mu[i]?'on':'off'}`:`チャンネル${N[i]}を${mu[i]?'鳴らす':'消す'}`}dirty=true;fresh=2}
+function muUi(){const all=game||mu.filter(m=>m).length<2?1:0;for(let i=0;i<3;i++)XG[0][i]=XG[1][i]=all;if(!game&&mu[0])XG[1][2]=0; // chip 3's C is the tune once more
+ for(let i=0;i<3;i++){MG[i]=game||!mu[i]?1:0;pr($('mm'+i),mu[i]);pr($('ms'+i),alone(i));pr($('ma'+i),!mu[i]);$('ma'+i).title=lang==='en'?`Turn channel ${N[i]} ${mu[i]?'on':'off'}`:`チャンネル${N[i]}を${mu[i]?'鳴らす':'消す'}`}dirty=true;fresh=2}
 for(let i=0;i<3;i++){$('mm'+i).onclick=$('ma'+i).onclick=()=>setMute(mu.map((m,k)=>k===i?!m:m));$('ms'+i).onclick=()=>setMute(alone(i)?[false,false,false]:mu.map((_,k)=>k!==i))}
 // ---- how far the pictures stay behind the chip: what is prepared ahead, and the delay of the listener's earphones ----
 let lag=Math.max(0,Math.min(500,+store.get('ssg-lag')||0));const behind=()=>run&&ac&&next?Math.max(0,next-ac.currentTime)+lag/1000:0;
@@ -839,29 +943,31 @@ $('lb').onclick=()=>lagOpen($('lg').hidden);$('lx').onclick=()=>lagOpen(false);$
 $('lg').onclick=e=>{const d=e.target.dataset;if(d.n)setLag(lag+ +d.n);else if(d.s)setLag(+d.s)};addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('lg').hidden)lagOpen(false)});
 // ---- piano roll, drawn under the waveforms ----
 // left of the line: what really sounded, keys and effects included. Right of it: what the song will play next
-const HN=512,past=new Float32Array(HN*4).fill(NaN);let hc=0,coming={fn:PLAY.get(last)?.[ver]||PLAY.get(last)?.[1],i:0,at:0},head=0,headT=0;
+const HN=512,NC=12,past=new Float32Array(HN*NC).fill(NaN);let hc=0,coming={fn:songFn(last),i:0,at:0},head=0,headT=0;
 // one frame of registers -> 3 pitches (NaN: silent) and one number with a bit for each channel that plays noise
 function notes(r,o,k){let z=0;for(let i=0;i<3;i++){const v=r[8+i],t=!(r[7]>>i&1),n=!(r[7]>>(i+3)&1);let f=0;
   if(v){if(t)f=CLK/16/((r[i*2]|r[i*2+1]<<8)||1);else if(v&16&&!n)f=CLK/((r[13]&3)===2?512:256)/((r[11]|r[12]<<8)||1);if(n)z|=1<<i}
   o[k+i]=f>20?69+12*Math.log2(f/440):NaN}o[k+3]=z}
-function note(){notes(R,past,hc%HN*4);hc++;coming={fn:song?.F?song:null,i:sf,at:hc}}
+function note(){const o=hc%HN*NC,K=song?.K||0;notes(R,past,o);for(let k=1;k<3;k++)if(k<K)notes(xc[k-1].R,past,o+k*4);else past.fill(NaN,o+k*4,o+k*4+4);hc++;coming={fn:song?.F?song:null,i:sf,at:hc}}
 const sheets=new WeakMap();
-function sheet(fn){let o=sheets.get(fn);if(o)return o;o=new Float32Array(fn.F*4);const r=new Uint8Array(14);r[7]=63;rec=true;cap=(a,v)=>{r[a]=v&MASK[a]};for(let i=0;i<fn.F;i++){fn(i);notes(r,o,i*4)}cap=null;rec=false;sheets.set(fn,o);return o}
+function sheet(fn){let o=sheets.get(fn);if(o)return o;o=new Float32Array(fn.F*NC).fill(NaN);const r=[0,1,2].map(()=>{const r=new Uint8Array(14);r[7]=63;return r});rec=true;cap=(a,v)=>{r[0][a]=v&MASK[a]};capx=(k,a,v)=>{r[k+1][a]=v};for(let i=0;i<fn.F;i++){fn(i);for(let k=0;k<(fn.K||1);k++)notes(r[k],o,i*NC+k*4)}cap=capx=null;rec=false;sheets.set(fn,o);return o}
 function roll(x0,y0,w,h){const now=performance.now(),to=hc-behind()*60;
  // stopped: the line stays where the sound was
  if(run){head+=(now-headT)*.06;const off=to-head;head=Math.abs(off)>5?to:head+off*.1}else if(head>hc||head<hc-60)head=hc;headT=now;
  const span=Math.max(240,w/4),sx=w/span,hx=x0+w*.28,H=h-15,a0=Math.floor(head-span*.28),a1=Math.ceil(head+span*.72),c=coming,sh=c.fn&&sheet(c.fn),F=c.fn?.F;
  g.fillStyle='#17393e';g.fillRect(x0,y0+h-10,w,10);g.save();g.beginPath();g.rect(x0,y0,w,h);g.clip();
  const NZ=(mu[0]?0:1)|(mu[1]?0:2)|(mu[2]?0:4);
- for(let i=3;i>=0;i--){g.fillStyle=i<3?COL[i]:'#fff';g.globalAlpha=i<3&&mu[i]?.22:1;g.beginPath();let sy=NaN,sa=0;
-  for(let a=a0;a<=a1+1;a++){let v=NaN;if(a<=a1){if(a<hc){if(a>=0&&hc-a<=HN)v=past[a%HN*4+i]}else if(sh){let q=c.i+a-c.at;if(!c.fn.once||q<F)v=sh[q%F*4+i]}}
-   const y=i===3?((v&NZ)>0?y0+h-8:NaN):Number.isNaN(v)?NaN:Math.round((y0+(1-(Math.max(24,Math.min(104,v))-24)/80)*(H-3))*2)/2;
-   if(y!==sy){if(!Number.isNaN(sy))g.rect(hx+(sa-head)*sx,sy,(a-sa)*sx+.3,i===3?6:3);sy=y;sa=a}}g.fill()}
+ // chips 2 and 3 first, so that chip 1 lies on top; row 3 is the noise of all of them
+ const at=(a,k)=>{if(a<hc)return a>=0&&hc-a<=HN?past[a%HN*NC+k]:NaN;if(!sh)return NaN;const q=c.i+a-c.at;return!c.fn.once||q<F?sh[q%F*NC+k]:NaN};
+ for(const i of c.fn?.K||hc&&past[(hc-1)%HN*NC+7]>=0?[8,9,10,4,5,6,3,2,1,0]:[3,2,1,0]){const k=i>>2,x=k?XG[k-1][i&3]:1,z=i===3;g.fillStyle=k?XCOL[k-1]:z?'#fff':COL[i];g.globalAlpha=k?x?.75:.15:!z&&mu[i]?.22:1;g.beginPath();let sy=NaN,sa=0;
+  for(let a=a0;a<=a1+1;a++){let v=NaN;if(a<=a1)v=z?at(a,3)&NZ|(XG[0][1]?at(a,7)|at(a,11):0):at(a,i);
+   const y=z?v>0?y0+h-8:NaN:Number.isNaN(v)?NaN:Math.round((y0+(1-(Math.max(24,Math.min(104,v))-24)/80)*(H-3))*2)/2;
+   if(y!==sy){if(!Number.isNaN(sy))g.rect(hx+(sa-head)*sx,sy,(a-sa)*sx+.3,z?6:k?2.5:3);sy=y;sa=a}}g.fill()}
  g.restore();g.globalAlpha=1;g.fillStyle='#ffffff90';g.fillRect(hx,y0,1.5,h)}
 // ---- scope ----
 const cv=$('sc'),g=cv.getContext('2d');let cw=0,cvh=0;
 function draw(){const w=cw||cv.clientWidth,h=cvh||cv.clientHeight,d=devicePixelRatio||1;if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
- g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);const n=Math.round(sr*.02),rq=((rp-Math.min(LEN-n*4,Math.round(behind()*sr)))%LEN+LEN)%LEN,lx=46,ph=Math.round(h*(h<200?.34:.38)),rh=(h-ph)/4,gap=Math.min(12,rh*.3),get=(i,k)=>i<3?ring[i][k]:(ring[0][k]*MG[0]+ring[1][k]*MG[1]+ring[2][k]*MG[2])/3;
+ g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);const n=Math.round(sr*.02),rq=((rp-Math.min(LEN-n*4,Math.round(behind()*sr)))%LEN+LEN)%LEN,lx=46,ph=Math.round(h*(h<200?.34:.38)),rh=(h-ph)/4,gap=Math.min(12,rh*.3),get=(i,k)=>i<3?ring[i][k]:Math.min(1,(ring[0][k]*MG[0]+ring[1][k]*MG[1]+ring[2][k]*MG[2]+ring[3][k])/3);
  g.font='16px DotGothic16,"Noto Sans CJK JP",sans-serif';g.textBaseline='middle';
  for(let i=0;i<4;i++){const y0=rh*(i+1)-gap*.45,am=rh-gap;g.strokeStyle='#1d4a4f';g.lineWidth=1;g.beginPath();g.moveTo(lx,y0+.5);g.lineTo(w,y0+.5);g.stroke();
   let s=(rq-n-1+LEN)%LEN,mx=0;const src=i<3?i:0;for(let k=0;k<n*2;k++)mx=Math.max(mx,ring[src][(rq-1-k+LEN)%LEN]);
@@ -947,7 +1053,7 @@ const now=()=>PLAY.has(last)?last:M?.name||'はじまり';
 async function show(force){if(!open)return;const n=now(),W=$s('sv').clientWidth-20;if(!force&&M&&M.name===n&&M.v===ver&&W===wid)return;const id=++busy;let V;try{V=await load1()}catch{$s('sg').textContent=tl('譜面を描く部品を読み込めませんでした。通信できる所で、もう一度開いてください。');return}
  if(id!==busy||!open)return;M=model(n,ver);wid=W;try{await document.fonts?.load?.('12px "M PLUS 1p"','譜')}catch{}if(id!==busy)return;map=render(V,M,on,$s('sg'),W,W<560?.8:W<1000?.95:1.05);$s('sv').scrollTop=0;lineY=-1;links();$s('ss').value=n;[0,1,2,3].forEach(i=>{pr($s('sb'+i),on[i]);$s('sb'+i).disabled=!M.used[i]})}
 // once a frame while the sheet is open: the line that shows what is heard now
-function tick(){if(!open||!M||!map.length||game)return;const c=$s('sl2'),q=coming.fn;if(q!==M.fn){c.hidden=true;return}const f=coming.i+hc-behind()*60-coming.at,t=q.st((Math.max(0,f)%q.F)),b=Math.min(M.n-1,Math.floor(t/M.sc.bar)),m=map[b],p=t-b*M.sc.bar;let i=0;while(i+1<m.x.length&&m.x[i+1][0]<=p)i++;
+function tick(){if(!open||!M||!map.length||game)return;const c=$s('sl2'),q=coming.fn?.base||coming.fn;if(q!==M.fn){c.hidden=true;return}const f=coming.i+hc-behind()*60-coming.at,t=q.st((Math.max(0,f)%q.F)),b=Math.min(M.n-1,Math.floor(t/M.sc.bar)),m=map[b],p=t-b*M.sc.bar;let i=0;while(i+1<m.x.length&&m.x[i+1][0]<=p)i++;
  const a=m.x[i],e=m.x[i+1]||[M.sc.bar,m.end],x=a[1]+(e[1]-a[1])*Math.min(1,(p-a[0])/(e[0]-a[0]||1));c.hidden=false;c.style.transform=`translate(${(x+10).toFixed(1)}px,${m.y+8}px)`;if(c.h!==m.h){c.h=m.h;c.style.height=m.h+'px'}
  if(run&&m.line!==lineY&&performance.now()-hold>3000){lineY=m.line;const v=$s('sv');if(v.scrollHeight>v.clientHeight+4)v.scrollTo({top:Math.max(0,m.line-(v.clientHeight-m.h>m.h?m.h*.6:0)),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
 // ---- files ----
@@ -1536,8 +1642,8 @@ const ICON=new Map([[DAN,tile(HEROINE,2,3,[['#1d2560',0,0,20,20],['#fff3c4',15,1
 const icon=g=>`<img alt="" src="${ICON.get(g).toDataURL()}">`;
 
 let backY=0;
-function openGame(n){const g=GAMES.find(x=>x.name===n);if(!game)backY=scrollY;document.body.classList.add('play');$('gm').hidden=false;RPG.id++;gag=0;game=g;muUi();mode='title';gt=0;paused=false;for(const k in inp)inp[k]=false;g.init();stop();$('gh').innerHTML=icon(g)+tl(g.name);$('gw').textContent=tl(g.how);$('gp').dataset.g=g.name;scrollTo(0,0);gc.focus({preventScroll:true});for(const b of $('d3').children)b.setAttribute('aria-pressed',b.dataset.g===n);const bt=$('d3').querySelector(`[data-g="${n}"]`),x=bt.offsetLeft-$('d3').offsetLeft;if(x<$('d3').scrollLeft||x+bt.offsetWidth>$('d3').scrollLeft+$('d3').clientWidth)$('d3').scrollLeft=x-20;place();wake(true);media(true);dirty=true}
-function closeGame(){if(!game)return;PF.skip=PF.cut=0;dirty=true;letGo();RPG.id++;game=null;muUi();gag=0;$('gm').hidden=true;document.body.classList.remove('play');scrollTo(0,backY);stop();dirty=true}
+function openGame(n){const g=GAMES.find(x=>x.name===n);if(!game)backY=scrollY;document.body.classList.add('play');$('gm').hidden=false;RPG.id++;gag=0;game=g;one=g===RPG;muUi();mode='title';gt=0;paused=false;for(const k in inp)inp[k]=false;g.init();stop();$('gh').innerHTML=icon(g)+tl(g.name);$('gw').textContent=tl(g.how);$('gp').dataset.g=g.name;scrollTo(0,0);gc.focus({preventScroll:true});for(const b of $('d3').children)b.setAttribute('aria-pressed',b.dataset.g===n);const bt=$('d3').querySelector(`[data-g="${n}"]`),x=bt.offsetLeft-$('d3').offsetLeft;if(x<$('d3').scrollLeft||x+bt.offsetWidth>$('d3').scrollLeft+$('d3').clientWidth)$('d3').scrollLeft=x-20;place();wake(true);media(true);dirty=true}
+function closeGame(){if(!game)return;PF.skip=PF.cut=0;dirty=true;letGo();RPG.id++;game=null;one=false;muUi();gag=0;remap();$('gm').hidden=true;document.body.classList.remove('play');scrollTo(0,backY);stop();dirty=true}
 function press(k,v){if(v&&!inp[k])hit[k]=true;inp[k]=v;if(v&&paused){paused=false;hit[k]=false}}
 // the name of the song that is playing now; empty while the music is silent
 let bgn='';function bgm(){const n=run&&song?.F&&!(gag&8)?'BGM♪ '+tl(cur):'';if(n!==bgn){bgn=n;$('bg').textContent=n}}

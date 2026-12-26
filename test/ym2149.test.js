@@ -99,7 +99,7 @@ test('index.html and ym2149.js make the same sound', () => {
   };
   const sim = new Function(`
     ${cut('const DAC=[', '</script>')}
-    const CLK=2e6,chip=makeChip(),S=[0,0,0],DV=DAC.map(v=>v/4095),run=false,frame=()=>{},note=()=>{};
+    const CLK=2e6,chip=makeChip(),S=[0,0,0],DV=DAC.map(v=>v/4095),run=false,frame=()=>{},note=()=>{},song=null;
     ${cut('const LEN=', '\n// ---- ')}
     filter();
     let dc=0,px=0;

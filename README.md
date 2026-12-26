@@ -65,9 +65,9 @@ Just open `index.html`.
 
 ## Extra: original songs
 
-There are 26 songs, each in two versions. v2 is a different arrangement of v1, except for "Sea", where v2 is a different song.
+There are 26 songs, each in two versions. v2 is a different arrangement of v1, except for "Sea", where v2 is a different song. v2 can also be played by two or three chips in stereo, with more parts. The demo page starts with three chips.
 
-The demo page plays them with sheet music. PDF, MIDI and MusicXML files are in [`scores`](scores).
+The demo page plays them with sheet music (the parts for one chip). PDF, MIDI and MusicXML files are in [`scores`](scores).
 
 ![Sheet music](docs/score.png)
 
