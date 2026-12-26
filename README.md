@@ -79,7 +79,7 @@ Six games use the songs as background music: a bullet hell shooter, a platformer
 
 ## Extra: song editor
 
-You can write your own songs in a piano roll, or edit the ones that are already there. Press "Edit" on the demo page.
+You can write your own songs in a piano roll, or edit the ones that are already there. Press "+ New" or "Edit" on the demo page.
 
 - Write a melody and the backing is added automatically, in one of seven genres
 - Up to nine channels with three chips, with a mixer (volume, pan, mute and solo)
