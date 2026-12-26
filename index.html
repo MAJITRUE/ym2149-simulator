@@ -15,7 +15,7 @@ Where to change things (all plain JavaScript, no build step)
   const DEMO        sound effects: one function per effect, called 60 times a second, writing chip registers
   const ACTION / SHOOT / DAN / RACE / RPG   the games: init(), step() 60 times a second, draw() on 256 x 192
   const STAGES, MAPS, FOES                  levels, maps and enemies as text and tables
-  EN, EH            the English of every text on the page. The stories of the games are in Japanese only
+  EN, EH            the English of every text on the page. For a new entry in the change log: <p data-en="English">Japanese</p>
   spr([...])        pictures as text, one letter per pixel, colours in PAL
 -->
 <html lang="ja"><head><meta charset="utf-8"><title>YM2149（AY-3-8910）シミュレーター</title>
@@ -237,8 +237,8 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-音符などの記号の形は、VexFlowに入っているBravura（Steinberg、SIL Open Font License 1.1）です。</pre></details>
-<details><summary>BSD 3-Clause（音を作る部分、ym2149_audio）</summary><pre id="li"></pre></details><h2 id="log">更新履歴</h2><h3>2026/12/27</h3><dl><dt><time datetime="2026-12-27T05:24:40+09:00">05:24:40</time></dt><dd><p>ピアノロールをはじくと、慣性で回り続けるようにしました</p><p>音が始まる前にピアノロールを動かすと、震えるのを直しました</p></dd><dt><time datetime="2026-12-27T05:17:36+09:00">05:17:36</time></dt><dd><p>ピアノロールを横にこすると、レコードのように曲を巻き戻したり早送りしたりできるようにしました</p></dd><dt><time datetime="2026-12-27T05:12:24+09:00">05:12:24</time></dt><dd><p>パソコンの譜面で、パートと保存のボタンの行を隠せるようにしました</p></dd><dt><time datetime="2026-12-27T05:09:59+09:00">05:09:59</time></dt><dd><p>スマホで、鍵盤の「エンベロープ」が次の行に落ちるのを直しました</p></dd><dt><time datetime="2026-12-27T05:07:20+09:00">05:07:20</time></dt><dd><p>説明の文章を減らしました</p></dd><dt><time datetime="2026-12-27T05:01:34+09:00">05:01:34</time></dt><dd><p>スマホなど狭い画面で、譜面のパート選びと保存を「表示」と「保存」のメニューにまとめました</p></dd><dt><time datetime="2026-12-27T04:57:52+09:00">04:57:52</time></dt><dd><p>開いてすぐ譜面を出すと、再生ボタンの矢印が見えないのを直しました</p></dd><dt><time datetime="2026-12-27T04:55:56+09:00">04:55:56</time></dt><dd><p>スマホで、「音の設定」と「レジスタ」の高さを半分くらいにしました</p><p>譜面のボタンを「♪譜面」にして、再生ボタンから離しました</p></dd><dt><time datetime="2026-12-27T04:51:30+09:00">04:51:30</time></dt><dd><p>譜面の音符を押すと、そこから鳴るようにしました</p><p>譜面のパートやチップを切り替えたとき、最初の小節に戻ってしまうのを直しました</p><p>パソコンで譜面を開いたとき、最初はメロディ、伴奏、低音の3パートだけを出すようにしました</p></dd><dt><time datetime="2026-12-27T04:48:02+09:00">04:48:02</time></dt><dd><p>譜面を開くボタンを、再生ボタンの下に移しました</p></dd><dt><time datetime="2026-12-27T04:42:28+09:00">04:42:28</time></dt><dd><p>譜面のPDFを、画面で選んだパートだけで保存するようにしました（GitHubのページ）</p></dd><dt><time datetime="2026-12-27T04:37:42+09:00">04:37:42</time></dt><dd><p>スマホで画面が横にずれるのを直しました</p><p>譜面、PDF、MIDI、MusicXMLが、2チップと3チップのパートに対応しました</p></dd><dt><time datetime="2026-12-27T04:21:13+09:00">04:21:13</time></dt><dd><p>「音の設定」と「レジスタ」に、チップを選ぶタブを付けました。2つ目と3つ目のチップの音も変えられます</p></dd><dt><time datetime="2026-12-27T04:18:23+09:00">04:18:23</time></dt><dd><p>波形のA、B、Cのボタンを、チップごとに付けました</p></dd><dt><time datetime="2026-12-27T04:13:14+09:00">04:13:14</time></dt><dd><p>2チップと3チップのとき、波形をチップごとに横に並べて、全部の音が見えるようにしました。波形を押すと、その音だけ消せます</p></dd><dt><time datetime="2026-12-27T04:07:56+09:00">04:07:56</time></dt><dd><p>曲を2チップ、3チップでも鳴らせるようにしました。上の「チップ」で数を選べます。最初は3チップです</p><p>曲がステレオになりました</p><p>ピアノロールに、2つ目と3つ目のチップの音も出るようにしました</p><p>RPGの曲は、お話に合わせて1チップのままです</p></dd><dt><time datetime="2026-12-27T03:43:05+09:00">03:43:05</time></dt><dd><p>譜面を開き直すと、「閉じる」に赤い枠が出るのを直しました</p></dd><dt><time datetime="2026-12-27T03:40:23+09:00">03:40:23</time></dt><dd><p>ページの右上にGitHubへのリンクを付けました</p></dd><dt><time datetime="2026-12-27T03:30:37+09:00">03:30:37</time></dt><dd><p>譜面を全画面で開くようにしました。開いたまま曲やv1・v2を切り替えられます</p></dd><dt><time datetime="2026-12-27T03:22:06+09:00">03:22:06</time></dt><dd><p>オリヅル便のクリア画面で、文字がはみ出すのを直しました</p></dd><dt><time datetime="2026-12-27T03:14:05+09:00">03:14:05</time></dt><dd><p>ソースコードをGitHubで公開しました</p><p>英語で表示できるようにしました。右上の「EN」で切り替わります</p><p>譜面のPDF、MIDI、MusicXMLを、だれでも保存できるようにしました</p></dd><dt><time datetime="2026-12-27T02:13:33+09:00">02:13:33</time></dt><dd><p>曲を譜面で見られるようにしました。鳴っている所に線が出ます</p><p>譜面をPDF、MIDI、MusicXMLにできるようにしました</p></dd><dt><time datetime="2026-12-27T01:55:11+09:00">01:55:11</time></dt><dd><p>チャンネルごとに、音を消せるようにしました。波形の左のA、B、Cを押すと切り替わります。「音の設定」には、ミュートとソロのボタンがあります</p><p>はじまりにもv2を作りました</p></dd><dt><time datetime="2026-12-27T01:46:14+09:00">01:46:14</time></dt><dd><p>v2の夜の回路を、途中でドラムと低音が減らないようにしました</p></dd><dt><time datetime="2026-12-27T01:42:38+09:00">01:42:38</time></dt><dd><p>ゲーム中に、流れている曲の名前を表示するようにしました</p></dd><dt><time datetime="2026-12-27T01:36:44+09:00">01:36:44</time></dt><dd><p>v2のダッシュを、v1とほぼ同じ速さにしました</p></dd><dt><time datetime="2026-12-27T01:29:06+09:00">01:29:06</time></dt><dd><p>v2の曲を作り直しました。多くの曲で伴奏とドラムの音数を増やし、ダッシュは速く、雪の夜は落ち着いた音にしました</p><p>v2の海は、メロディから新しい曲になりました</p></dd><dt><time datetime="2026-12-27T01:09:38+09:00">01:09:38</time></dt><dd><p>遅延の設定を付けました。Bluetoothイヤホンの音の遅れに、波形とピアノロールを合わせられます</p></dd><dt><time datetime="2026-12-27T01:04:44+09:00">01:04:44</time></dt><dd><p>曲のリズム、伴奏、鳴らし方を作り直して、v2にしました。前の鳴り方は、上の「v1」で聴けます</p><p>波形の下に、ピアノロールを付けました。効果音や、鍵盤で弾いた音も出ます</p></dd><dt><time datetime="2026-12-27T00:59:35+09:00">00:59:35</time></dt><dd><p>戦いのあとなどに、指を離してもスティックが倒れたままになることがあるのを直しました</p></dd><dt><time datetime="2026-12-27T00:47:27+09:00">00:47:27</time></dt><dd><p>アクションで、段差のふちで壁に埋まって動けなくなるのを直しました</p><p>ゲームパッドで遊べるようにしました。左スティックか十字キーで移動、下のボタンがA、右のボタンがB、LとRが低速、スタートが一時停止です</p></dd><dt><time datetime="2026-12-27T00:38:33+09:00">00:38:33</time></dt><dd><p>波形とレジスタの描画を軽くしました</p><p>ゲームの動きが、がたつきにくいようにしました</p><p>iPhoneで、ボタンを押したときに虫眼鏡が出にくいようにしました</p></dd></dl><h3>2026/12/26</h3><dl><dt><time datetime="2026-12-26T23:55:19+09:00">23:55:19</time></dt><dd><p>iPhoneで、スワイプやスティックから始めても音が鳴るようにしました</p><p>電話やほかのアプリに音を止められたあと、自動で鳴り直すようにしました</p></dd><dt><time datetime="2026-12-26T23:24:54+09:00">23:24:54</time></dt><dd><p>低い画面で、上に固定される部分を細くしました</p></dd><dt><time datetime="2026-12-26T23:21:54+09:00">23:21:54</time></dt><dd><p>RPGの「まもりのわおん」でも、曲が止まらないようにしました</p></dd><dt><time datetime="2026-12-26T23:20:02+09:00">23:20:02</time></dt><dd><p>オリヅル便で、輪や門をくぐったときに曲が止まらないようにしました。音も新しくしました</p><p>スマホで、曲やゲームのボタンが最初の画面に入るようにしました</p></dd><dt><time datetime="2026-12-26T23:17:11+09:00">23:17:11</time></dt><dd><p>iPhoneで、ゲームをコントローラーから始めると音が鳴らないことがあるのを直しました</p><p>更新履歴を付けました</p></dd><dt><time datetime="2026-12-26T23:11:27+09:00">23:11:27</time></dt><dd><p>レジスタで、手で変えたビットを青くしました。行ごとのリセットも付けました</p></dd><dt><time datetime="2026-12-26T23:08:31+09:00">23:08:31</time></dt><dd><p>3Dシューティング「オリヅル便」と、その曲3つを追加しました</p><p>弾幕とシューティングでも、絵の下にコントローラーを出すようにしました</p></dd><dt><time datetime="2026-12-26T22:58:21+09:00">22:58:21</time></dt><dd><p>重ねたコントローラーを、画面のいちばん下に寄せました</p></dd><dt><time datetime="2026-12-26T22:54:21+09:00">22:54:21</time></dt><dd><p>画面が小さいとき、コントローラーを絵に重ねて出すようにしました。ボタンで切り替えられます</p><p>シューティングを、画面のどこを指でなぞっても動くようにしました</p><p>レースのカーブで、道の先が画面の外に出ていたのを直しました</p></dd><dt><time datetime="2026-12-26T22:19:56+09:00">22:19:56</time></dt><dd><p>ソースコードが表示されないのを直しました</p></dd><dt><time datetime="2026-12-26T22:18:19+09:00">22:18:19</time></dt><dd><p>リンクを貼ったときの画像を、曲「宇宙」の波形に替えました</p></dd><dt><time datetime="2026-12-26T22:17:10+09:00">22:17:10</time></dt><dd><p>リンクを貼ったときの画像を付けました</p></dd><dt><time datetime="2026-12-26T22:14:25+09:00">22:14:25</time></dt><dd><p>弾幕、アクション、RPGの難しさと内容を見直しました。RPGは結末も変えました</p><p>アクションの描画を軽くしました</p></dd><dt><time datetime="2026-12-26T22:01:12+09:00">22:01:12</time></dt><dd><p>RPGで、本棚や町のものを調べられるようにしました</p><p>弾幕、アクション、RPGの不具合を直しました</p></dd><dt><time datetime="2026-12-26T21:58:47+09:00">21:58:47</time></dt><dd><p>処理が重いときも、曲のテンポが崩れにくいようにしました</p></dd><dt><time datetime="2026-12-26T21:49:54+09:00">21:49:54</time></dt><dd><p>ゲーム中は、ゲームだけの画面にしました</p></dd><dt><time datetime="2026-12-26T21:46:38+09:00">21:46:38</time></dt><dd><p>スマホで、鍵盤の上からでもスクロールできるようにしました</p></dd><dt><time datetime="2026-12-26T21:44:33+09:00">21:44:33</time></dt><dd><p>URLを自由に配ってよいことを書きました</p></dd><dt><time datetime="2026-12-26T21:43:52+09:00">21:43:52</time></dt><dd><p>ソースコードを公開し、自分で変えられるようにしました（MIT）</p><p>ゲーム中に、処理の重さを表示するようにしました</p></dd><dt><time datetime="2026-12-26T21:34:08+09:00">21:34:08</time></dt><dd><p>音量やゲームの記録を、localStorageに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:32:04+09:00">21:32:04</time></dt><dd><p>音量やゲームの記録を、クッキーに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:30:29+09:00">21:30:29</time></dt><dd><p>ゲームのアイコンを正方形にそろえました</p></dd><dt><time datetime="2026-12-26T21:29:53+09:00">21:29:53</time></dt><dd><p>ゲームにアイコンを付け、弾幕を先頭にしました</p></dd><dt><time datetime="2026-12-26T21:27:32+09:00">21:27:32</time></dt><dd><p>アクションの音符に縁を付けて、背景と見分けやすくしました</p></dd><dt><time datetime="2026-12-26T21:26:28+09:00">21:26:28</time></dt><dd><p>iPhoneで、長押しすると文字が選ばれるのを直しました</p></dd><dt><time datetime="2026-12-26T21:25:20+09:00">21:25:20</time></dt><dd><p>スマホ用のスティックを付けました</p></dd><dt><time datetime="2026-12-26T21:22:59+09:00">21:22:59</time></dt><dd><p>ゲームオーバーやステージクリアなどの短い曲を追加しました</p><p>音量を覚えるようにしました</p><p>iPhoneの消音スイッチが入っていても鳴るようにしました</p></dd><dt><time datetime="2026-12-26T21:17:31+09:00">21:17:31</time></dt><dd><p>弾幕のゲームを追加しました</p><p>アクションの曲を面ごとに分けました</p></dd><dt><time datetime="2026-12-26T21:06:06+09:00">21:06:06</time></dt><dd><p>アクション、シューティング、レース、RPGのゲームを追加しました</p><p>曲と効果音を増やしました</p><p>画面の上に、小さい鍵盤を固定しました</p></dd><dt><time datetime="2026-12-26T20:53:22+09:00">20:53:22</time></dt><dd><p>最初に公開した版です。鍵盤、11曲、効果音、波形の表示、レジスタの操作が入っています</p></dd></dl></footer>
+<span data-h="h5">音符などの記号の形は、VexFlowに入っているBravura（Steinberg、SIL Open Font License 1.1）です。</span></pre></details>
+<details><summary>BSD 3-Clause（音を作る部分、ym2149_audio）</summary><pre id="li"></pre></details><h2 id="log">更新履歴</h2><h3>2026/12/27</h3><dl><dt><time datetime="2026-12-27T05:37:44+09:00">05:37:44</time></dt><dd><p data-en="Everything is now in English, too: the stories of the games and this change log">ゲームのお話や更新履歴も、全部英語で読めるようにしました</p><p data-en="RPG: fixed HP turning into a fraction after running away from a fight">RPGで、戦いから逃げるとHPに端数が出ることがあるのを直しました</p></dd><dt><time datetime="2026-12-27T05:24:40+09:00">05:24:40</time></dt><dd><p data-en="Flick the piano roll and it keeps spinning with momentum">ピアノロールをはじくと、慣性で回り続けるようにしました</p><p data-en="Fixed the piano roll shaking when you move it before the sound starts">音が始まる前にピアノロールを動かすと、震えるのを直しました</p></dd><dt><time datetime="2026-12-27T05:17:36+09:00">05:17:36</time></dt><dd><p data-en="Drag the piano roll sideways to rewind or fast-forward the song, like a record">ピアノロールを横にこすると、レコードのように曲を巻き戻したり早送りしたりできるようにしました</p></dd><dt><time datetime="2026-12-27T05:12:24+09:00">05:12:24</time></dt><dd><p data-en="On computers, the row of part and save buttons in the score can be hidden">パソコンの譜面で、パートと保存のボタンの行を隠せるようにしました</p></dd><dt><time datetime="2026-12-27T05:09:59+09:00">05:09:59</time></dt><dd><p data-en="Fixed the keyboard&#x27;s &quot;Envelope&quot; button wrapping to the next line on phones">スマホで、鍵盤の「エンベロープ」が次の行に落ちるのを直しました</p></dd><dt><time datetime="2026-12-27T05:07:20+09:00">05:07:20</time></dt><dd><p data-en="Cut down on the explanatory text">説明の文章を減らしました</p></dd><dt><time datetime="2026-12-27T05:01:34+09:00">05:01:34</time></dt><dd><p data-en="On phones and other narrow screens, the score&#x27;s parts and saving are now in &quot;Show&quot; and &quot;Save&quot; menus">スマホなど狭い画面で、譜面のパート選びと保存を「表示」と「保存」のメニューにまとめました</p></dd><dt><time datetime="2026-12-27T04:57:52+09:00">04:57:52</time></dt><dd><p data-en="Fixed the missing arrow on the play button when the score is opened right after the page loads">開いてすぐ譜面を出すと、再生ボタンの矢印が見えないのを直しました</p></dd><dt><time datetime="2026-12-27T04:55:56+09:00">04:55:56</time></dt><dd><p data-en="On phones, &quot;Sound settings&quot; and &quot;Registers&quot; are now about half as tall">スマホで、「音の設定」と「レジスタ」の高さを半分くらいにしました</p><p data-en="The score button now says &quot;♪ Score&quot; and sits apart from the play button">譜面のボタンを「♪譜面」にして、再生ボタンから離しました</p></dd><dt><time datetime="2026-12-27T04:51:30+09:00">04:51:30</time></dt><dd><p data-en="Press a note in the score to play from there">譜面の音符を押すと、そこから鳴るようにしました</p><p data-en="Fixed the score jumping back to the first bar when you switch parts or chips">譜面のパートやチップを切り替えたとき、最初の小節に戻ってしまうのを直しました</p><p data-en="On computers, the score now opens with just three parts: melody, harmony and bass">パソコンで譜面を開いたとき、最初はメロディ、伴奏、低音の3パートだけを出すようにしました</p></dd><dt><time datetime="2026-12-27T04:48:02+09:00">04:48:02</time></dt><dd><p data-en="Moved the score button below the play button">譜面を開くボタンを、再生ボタンの下に移しました</p></dd><dt><time datetime="2026-12-27T04:42:28+09:00">04:42:28</time></dt><dd><p data-en="Score PDFs now contain only the parts chosen on the screen (GitHub page)">譜面のPDFを、画面で選んだパートだけで保存するようにしました（GitHubのページ）</p></dd><dt><time datetime="2026-12-27T04:37:42+09:00">04:37:42</time></dt><dd><p data-en="Fixed the page sliding sideways on phones">スマホで画面が横にずれるのを直しました</p><p data-en="The score, PDF, MIDI and MusicXML now include the parts for two and three chips">譜面、PDF、MIDI、MusicXMLが、2チップと3チップのパートに対応しました</p></dd><dt><time datetime="2026-12-27T04:21:13+09:00">04:21:13</time></dt><dd><p data-en="Added tabs to choose the chip in &quot;Sound settings&quot; and &quot;Registers&quot;. You can now change the sound of the second and third chips, too">「音の設定」と「レジスタ」に、チップを選ぶタブを付けました。2つ目と3つ目のチップの音も変えられます</p></dd><dt><time datetime="2026-12-27T04:18:23+09:00">04:18:23</time></dt><dd><p data-en="Each chip now has its own A, B and C buttons beside the waveforms">波形のA、B、Cのボタンを、チップごとに付けました</p></dd><dt><time datetime="2026-12-27T04:13:14+09:00">04:13:14</time></dt><dd><p data-en="With two or three chips, the waveforms are side by side, chip by chip, so every channel can be seen. Press a waveform to mute it">2チップと3チップのとき、波形をチップごとに横に並べて、全部の音が見えるようにしました。波形を押すと、その音だけ消せます</p></dd><dt><time datetime="2026-12-27T04:07:56+09:00">04:07:56</time></dt><dd><p data-en="Songs can now play on two or three chips. Choose the number under &quot;Chips&quot; at the top. The default is three">曲を2チップ、3チップでも鳴らせるようにしました。上の「チップ」で数を選べます。最初は3チップです</p><p data-en="Songs are now in stereo">曲がステレオになりました</p><p data-en="The piano roll now shows the notes of the second and third chips">ピアノロールに、2つ目と3つ目のチップの音も出るようにしました</p><p data-en="Songs in the RPG stay on one chip, to fit the story">RPGの曲は、お話に合わせて1チップのままです</p></dd><dt><time datetime="2026-12-27T03:43:05+09:00">03:43:05</time></dt><dd><p data-en="Fixed the red outline on &quot;Close&quot; when the score is opened again">譜面を開き直すと、「閉じる」に赤い枠が出るのを直しました</p></dd><dt><time datetime="2026-12-27T03:40:23+09:00">03:40:23</time></dt><dd><p data-en="Added a link to GitHub at the top right of the page">ページの右上にGitHubへのリンクを付けました</p></dd><dt><time datetime="2026-12-27T03:30:37+09:00">03:30:37</time></dt><dd><p data-en="The score now opens full screen. You can switch songs and v1/v2 while it is open">譜面を全画面で開くようにしました。開いたまま曲やv1・v2を切り替えられます</p></dd><dt><time datetime="2026-12-27T03:22:06+09:00">03:22:06</time></dt><dd><p data-en="Fixed text running off the clear screen in Paper Crane Express">オリヅル便のクリア画面で、文字がはみ出すのを直しました</p></dd><dt><time datetime="2026-12-27T03:14:05+09:00">03:14:05</time></dt><dd><p data-en="Published the source code on GitHub">ソースコードをGitHubで公開しました</p><p data-en="Added English. The &quot;EN&quot; button at the top right switches languages">英語で表示できるようにしました。右上の「EN」で切り替わります</p><p data-en="Anyone can now save the scores as PDF, MIDI or MusicXML">譜面のPDF、MIDI、MusicXMLを、だれでも保存できるようにしました</p></dd><dt><time datetime="2026-12-27T02:13:33+09:00">02:13:33</time></dt><dd><p data-en="Songs can now be viewed as sheet music, with a line at the current position">曲を譜面で見られるようにしました。鳴っている所に線が出ます</p><p data-en="Scores can be exported as PDF, MIDI and MusicXML">譜面をPDF、MIDI、MusicXMLにできるようにしました</p></dd><dt><time datetime="2026-12-27T01:55:11+09:00">01:55:11</time></dt><dd><p data-en="Channels can now be muted one by one. Press A, B or C to the left of the waveforms. &quot;Sound settings&quot; has Mute and Solo buttons">チャンネルごとに、音を消せるようにしました。波形の左のA、B、Cを押すと切り替わります。「音の設定」には、ミュートとソロのボタンがあります</p><p data-en="Beginning now has a v2 as well">はじまりにもv2を作りました</p></dd><dt><time datetime="2026-12-27T01:46:14+09:00">01:46:14</time></dt><dd><p data-en="In v2 of Night Circuit, the drums and bass no longer thin out partway">v2の夜の回路を、途中でドラムと低音が減らないようにしました</p></dd><dt><time datetime="2026-12-27T01:42:38+09:00">01:42:38</time></dt><dd><p data-en="Games now show the name of the song that is playing">ゲーム中に、流れている曲の名前を表示するようにしました</p></dd><dt><time datetime="2026-12-27T01:36:44+09:00">01:36:44</time></dt><dd><p data-en="v2 of Dash now runs at about the same speed as v1">v2のダッシュを、v1とほぼ同じ速さにしました</p></dd><dt><time datetime="2026-12-27T01:29:06+09:00">01:29:06</time></dt><dd><p data-en="Reworked the v2 songs. Many have busier harmony and drums, Dash is faster, and Snowy Night is calmer">v2の曲を作り直しました。多くの曲で伴奏とドラムの音数を増やし、ダッシュは速く、雪の夜は落ち着いた音にしました</p><p data-en="v2 of Sea is a new song, melody and all">v2の海は、メロディから新しい曲になりました</p></dd><dt><time datetime="2026-12-27T01:09:38+09:00">01:09:38</time></dt><dd><p data-en="Added a delay setting that matches the waveforms and piano roll to the lag of Bluetooth earphones">遅延の設定を付けました。Bluetoothイヤホンの音の遅れに、波形とピアノロールを合わせられます</p></dd><dt><time datetime="2026-12-27T01:04:44+09:00">01:04:44</time></dt><dd><p data-en="Reworked the rhythm, harmony and playing style of the songs as v2. The old versions are still there under &quot;v1&quot; at the top">曲のリズム、伴奏、鳴らし方を作り直して、v2にしました。前の鳴り方は、上の「v1」で聴けます</p><p data-en="Added a piano roll below the waveforms. It also shows sound effects and notes played on the keyboard">波形の下に、ピアノロールを付けました。効果音や、鍵盤で弾いた音も出ます</p></dd><dt><time datetime="2026-12-27T00:59:35+09:00">00:59:35</time></dt><dd><p data-en="Fixed the stick sometimes staying tilted after you let go, for example after a battle">戦いのあとなどに、指を離してもスティックが倒れたままになることがあるのを直しました</p></dd><dt><time datetime="2026-12-27T00:47:27+09:00">00:47:27</time></dt><dd><p data-en="Fixed getting stuck in the wall at the edge of a step in Platformer">アクションで、段差のふちで壁に埋まって動けなくなるのを直しました</p><p data-en="Games can be played with a gamepad. The left stick or D-pad moves, the bottom button is A, the right button is B, L and R slow you down, and Start pauses">ゲームパッドで遊べるようにしました。左スティックか十字キーで移動、下のボタンがA、右のボタンがB、LとRが低速、スタートが一時停止です</p></dd><dt><time datetime="2026-12-27T00:38:33+09:00">00:38:33</time></dt><dd><p data-en="Made drawing the waveforms and registers lighter">波形とレジスタの描画を軽くしました</p><p data-en="Games now run more smoothly">ゲームの動きが、がたつきにくいようにしました</p><p data-en="The magnifier shows up less often when you press buttons on iPhone">iPhoneで、ボタンを押したときに虫眼鏡が出にくいようにしました</p></dd></dl><h3>2026/12/26</h3><dl><dt><time datetime="2026-12-26T23:55:19+09:00">23:55:19</time></dt><dd><p data-en="On iPhone, sound now starts even if your first touch is a swipe or the stick">iPhoneで、スワイプやスティックから始めても音が鳴るようにしました</p><p data-en="Sound now comes back by itself after a call or another app interrupts it">電話やほかのアプリに音を止められたあと、自動で鳴り直すようにしました</p></dd><dt><time datetime="2026-12-26T23:24:54+09:00">23:24:54</time></dt><dd><p data-en="The part fixed to the top is now thinner on short screens">低い画面で、上に固定される部分を細くしました</p></dd><dt><time datetime="2026-12-26T23:21:54+09:00">23:21:54</time></dt><dd><p data-en="The music no longer stops for Shield Chord in the RPG, either">RPGの「まもりのわおん」でも、曲が止まらないようにしました</p></dd><dt><time datetime="2026-12-26T23:20:02+09:00">23:20:02</time></dt><dd><p data-en="The music no longer stops when you fly through rings and gates in Paper Crane Express. The sound is new, too">オリヅル便で、輪や門をくぐったときに曲が止まらないようにしました。音も新しくしました</p><p data-en="On phones, the song and game buttons now fit on the first screen">スマホで、曲やゲームのボタンが最初の画面に入るようにしました</p></dd><dt><time datetime="2026-12-26T23:17:11+09:00">23:17:11</time></dt><dd><p data-en="Fixed games sometimes being silent on iPhone when started from the on-screen controls">iPhoneで、ゲームをコントローラーから始めると音が鳴らないことがあるのを直しました</p><p data-en="Added this changelog">更新履歴を付けました</p></dd><dt><time datetime="2026-12-26T23:11:27+09:00">23:11:27</time></dt><dd><p data-en="Register bits changed by hand are now blue. Each row also has its own reset">レジスタで、手で変えたビットを青くしました。行ごとのリセットも付けました</p></dd><dt><time datetime="2026-12-26T23:08:31+09:00">23:08:31</time></dt><dd><p data-en="Added the 3D shooter Paper Crane Express and its three songs">3Dシューティング「オリヅル便」と、その曲3つを追加しました</p><p data-en="Bullet Hell and Shooter now have controls below the picture, too">弾幕とシューティングでも、絵の下にコントローラーを出すようにしました</p></dd><dt><time datetime="2026-12-26T22:58:21+09:00">22:58:21</time></dt><dd><p data-en="Moved the overlaid controls to the very bottom of the screen">重ねたコントローラーを、画面のいちばん下に寄せました</p></dd><dt><time datetime="2026-12-26T22:54:21+09:00">22:54:21</time></dt><dd><p data-en="On small screens, the controls lie over the picture. A button turns this on and off">画面が小さいとき、コントローラーを絵に重ねて出すようにしました。ボタンで切り替えられます</p><p data-en="In Shooter, you can now drag anywhere on the picture to move">シューティングを、画面のどこを指でなぞっても動くようにしました</p><p data-en="Fixed the road ahead running off the screen in curves in Race">レースのカーブで、道の先が画面の外に出ていたのを直しました</p></dd><dt><time datetime="2026-12-26T22:19:56+09:00">22:19:56</time></dt><dd><p data-en="Fixed the source code not showing">ソースコードが表示されないのを直しました</p></dd><dt><time datetime="2026-12-26T22:18:19+09:00">22:18:19</time></dt><dd><p data-en="The link preview image is now the waveform of the song Space">リンクを貼ったときの画像を、曲「宇宙」の波形に替えました</p></dd><dt><time datetime="2026-12-26T22:17:10+09:00">22:17:10</time></dt><dd><p data-en="Added a link preview image">リンクを貼ったときの画像を付けました</p></dd><dt><time datetime="2026-12-26T22:14:25+09:00">22:14:25</time></dt><dd><p data-en="Revised the difficulty and content of Bullet Hell, Platformer and RPG. The RPG also has a new ending">弾幕、アクション、RPGの難しさと内容を見直しました。RPGは結末も変えました</p><p data-en="Made drawing lighter in Platformer">アクションの描画を軽くしました</p></dd><dt><time datetime="2026-12-26T22:01:12+09:00">22:01:12</time></dt><dd><p data-en="In the RPG, you can now examine bookshelves and things around town">RPGで、本棚や町のものを調べられるようにしました</p><p data-en="Fixed bugs in Bullet Hell, Platformer and RPG">弾幕、アクション、RPGの不具合を直しました</p></dd><dt><time datetime="2026-12-26T21:58:47+09:00">21:58:47</time></dt><dd><p data-en="The tempo now holds up better when the page is under heavy load">処理が重いときも、曲のテンポが崩れにくいようにしました</p></dd><dt><time datetime="2026-12-26T21:49:54+09:00">21:49:54</time></dt><dd><p data-en="During a game, only the game is shown">ゲーム中は、ゲームだけの画面にしました</p></dd><dt><time datetime="2026-12-26T21:46:38+09:00">21:46:38</time></dt><dd><p data-en="On phones, you can now scroll from on top of the keyboard, too">スマホで、鍵盤の上からでもスクロールできるようにしました</p></dd><dt><time datetime="2026-12-26T21:44:33+09:00">21:44:33</time></dt><dd><p data-en="Added a note that you may share the URL freely">URLを自由に配ってよいことを書きました</p></dd><dt><time datetime="2026-12-26T21:43:52+09:00">21:43:52</time></dt><dd><p data-en="Released the source code, free to modify (MIT)">ソースコードを公開し、自分で変えられるようにしました（MIT）</p><p data-en="Games now show how heavy the processing is">ゲーム中に、処理の重さを表示するようにしました</p></dd><dt><time datetime="2026-12-26T21:34:08+09:00">21:34:08</time></dt><dd><p data-en="The volume and game records are now saved in localStorage">音量やゲームの記録を、localStorageに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:32:04+09:00">21:32:04</time></dt><dd><p data-en="The volume and game records are now saved in a cookie">音量やゲームの記録を、クッキーに保存するようにしました</p></dd><dt><time datetime="2026-12-26T21:30:29+09:00">21:30:29</time></dt><dd><p data-en="Made all game icons square">ゲームのアイコンを正方形にそろえました</p></dd><dt><time datetime="2026-12-26T21:29:53+09:00">21:29:53</time></dt><dd><p data-en="Added icons to the games and put Bullet Hell first">ゲームにアイコンを付け、弾幕を先頭にしました</p></dd><dt><time datetime="2026-12-26T21:27:32+09:00">21:27:32</time></dt><dd><p data-en="Notes in Platformer now have an outline, so they stand out from the background">アクションの音符に縁を付けて、背景と見分けやすくしました</p></dd><dt><time datetime="2026-12-26T21:26:28+09:00">21:26:28</time></dt><dd><p data-en="Fixed text being selected by a long press on iPhone">iPhoneで、長押しすると文字が選ばれるのを直しました</p></dd><dt><time datetime="2026-12-26T21:25:20+09:00">21:25:20</time></dt><dd><p data-en="Added an on-screen stick for phones">スマホ用のスティックを付けました</p></dd><dt><time datetime="2026-12-26T21:22:59+09:00">21:22:59</time></dt><dd><p data-en="Added short tunes for Game Over, Stage Clear and so on">ゲームオーバーやステージクリアなどの短い曲を追加しました</p><p data-en="The volume is now remembered">音量を覚えるようにしました</p><p data-en="Sound now plays on iPhone even with the silent switch on">iPhoneの消音スイッチが入っていても鳴るようにしました</p></dd><dt><time datetime="2026-12-26T21:17:31+09:00">21:17:31</time></dt><dd><p data-en="Added the game Bullet Hell">弾幕のゲームを追加しました</p><p data-en="Each stage in Platformer now has its own song">アクションの曲を面ごとに分けました</p></dd><dt><time datetime="2026-12-26T21:06:06+09:00">21:06:06</time></dt><dd><p data-en="Added the games Platformer, Shooter, Race and RPG">アクション、シューティング、レース、RPGのゲームを追加しました</p><p data-en="Added more songs and sound effects">曲と効果音を増やしました</p><p data-en="Fixed a small keyboard to the top of the screen">画面の上に、小さい鍵盤を固定しました</p></dd><dt><time datetime="2026-12-26T20:53:22+09:00">20:53:22</time></dt><dd><p data-en="First public version, with the keyboard, 11 songs, sound effects, waveforms and register controls">最初に公開した版です。鍵盤、11曲、効果音、波形の表示、レジスタの操作が入っています</p></dd></dl></footer>
 <script id="core">
 /* SSG core. Ported to JavaScript from ym2149_audio.vhd (https://github.com/dnotq/ym2149_audio).
 Changed: one step here is 8 chip clocks; the limit on very high tones is removed.
@@ -358,7 +358,7 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "効果音":"Sounds",
 "ゲーム":"Games",
 "音量":"Volume",
-"曲のバージョン":"Version of the songs",
+"曲のバージョン":"Song version",
 "チャンネルの音を出す、消す":"Channels on and off",
 "チャンネルA、B、Cと出力の波形と、鳴っている音を並べたピアノロール":"Waveforms of channels A, B, C and the output, with a piano roll",
 "遅延":"Delay",
@@ -370,21 +370,21 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "音を出す":"Play",
 "音を止める":"Stop",
 "音を出すには、画面を1回タップしてください":"Tap the screen once to turn on the sound",
-"（キーボードは矢印で移動、ZがA、XがB、弾幕はShiftで低速、Pで一時停止。ゲームパッドも使えます）":" (Keyboard: arrows to move, Z is A, X is B, Shift for slow in Bullet Hell, P to pause. Gamepads work too.)",
-"コントローラーを画面に重ねる":"Put the controls over the picture",
+"（キーボードは矢印で移動、ZがA、XがB、弾幕はShiftで低速、Pで一時停止。ゲームパッドも使えます）":" (Keyboard: arrow keys move, Z is A, X is B, Shift slows you down in Bullet Hell, P pauses. Gamepads work too.)",
+"コントローラーを画面に重ねる":"Show the controls over the picture",
 "ゲーム画面":"Game screen",
 "スティック":"Stick",
 "鍵盤":"Keyboard",
 "1オクターブ下げる":"Octave down",
 "1オクターブ上げる":"Octave up",
-"鍵盤のチャンネル":"Channel of the keyboard",
+"鍵盤のチャンネル":"Keyboard channel",
 "チャンネル":"Channel",
 "自動":"Auto",
 "エンベロープ":"Envelope",
 "譜面":"Score",
 "♪ 譜面":"♪ Score",
 "表示するパート":"Parts to show",
-"イヤホンで音が遅れるときに使います。縦の線を通る音と、聞こえる音がそろう所にします。":"For earphones that are late: set it so that notes cross the line when you hear them.",
+"イヤホンで音が遅れるときに使います。縦の線を通る音と、聞こえる音がそろう所にします。":"For earphones that lag. Set it so that you hear each note as it crosses the vertical line.",
 "このページのURLは、自由に配ってかまいません。":"Feel free to share the URL of this page.",
 "A 音程 下位":"A pitch low",
 "A 音程 上位":"A pitch high",
@@ -398,7 +398,7 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "ENVの形":"Env shape",
 "メロディ2":"Melody 2",
 "ハモリ":"2nd Voice",
-"合いの手":"Answers",
+"合いの手":"Fills",
 "和音":"Chords",
 "メロディ":"Melody",
 "伴奏":"Harmony",
@@ -409,7 +409,7 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "詳細を隠す":"Hide details",
 "詳細を表示":"Show details",
 "全パート":"All parts",
-"選んだパート":"Chosen parts",
+"選んだパート":"Selected parts",
 "譜面を描く部品を読み込めませんでした。通信できる所で、もう一度開いてください。":"The sheet music library could not be loaded. Please open it again when you are online.",
 "PDFを作っています…":"Making the PDF…",
 "保存できませんでした。":"Could not save the file.",
@@ -459,7 +459,7 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "MITライセンス（このページ）":"MIT License (this page)",
 "VexFlow（譜面を描く部分、MIT）":"VexFlow (sheet music, MIT)",
 "BSD 3-Clause（音を作る部分、ym2149_audio）":"BSD 3-Clause (sound chip, ym2149_audio)",
-"更新履歴":"Changelog (Japanese)",
+"更新履歴":"Changelog",
 "出力":"Out",
 "文字":"Text",
 "のコード":"",
@@ -515,14 +515,14 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "アクション":"Platformer",
 "オリヅル便":"Paper Crane Express",
 "シューティング":"Shooter",
-"動きながらAでショット。画面のどこを指でなぞっても動く":"A shoots. Drag anywhere on the picture to move",
-"左右でハンドル、下でブレーキ。アクセルは自動":"Left and right steer, down brakes. The throttle is automatic",
-"Aで話す・決定、Bでもどる・メニュー":"A talks and selects, B goes back and opens the menu (story in Japanese)",
-"当たるのは真ん中の点だけ。Aでショット、Bでボム。スティックを少し倒すと低速。画面のどこを指でなぞっても動く":"Only the dot in the middle can be hit. A shoots, B is a bomb. Tilt the stick a little to move slowly. Drag anywhere on the picture to move",
-"Aで撃つ。Bで紙飛行機になって、すばやく突き抜ける。画面のどこを指でなぞっても動く":"A shoots. B folds into a paper plane that dashes through. Drag anywhere on the picture to move",
-"Aでジャンプ、空中でもう一度Aを押すとふわっと浮く。Bで音符を飛ばす":"A jumps, A again in the air floats. B throws a note",
+"動きながらAでショット。画面のどこを指でなぞっても動く":"Move and shoot with A. You can also drag anywhere on the picture to move",
+"左右でハンドル、下でブレーキ。アクセルは自動":"Left and right steer, down brakes. You accelerate automatically",
+"Aで話す・決定、Bでもどる・メニュー":"A talks and selects, B goes back and opens the menu",
+"当たるのは真ん中の点だけ。Aでショット、Bでボム。スティックを少し倒すと低速。画面のどこを指でなぞっても動く":"Only the dot in your middle can be hit. A shoots, B drops a bomb. Tilt the stick slightly to move slowly. You can also drag anywhere on the picture to move",
+"Aで撃つ。Bで紙飛行機になって、すばやく突き抜ける。画面のどこを指でなぞっても動く":"A shoots. B folds you into a paper plane that dashes through things. You can also drag anywhere on the picture to move",
+"Aでジャンプ、空中でもう一度Aを押すとふわっと浮く。Bで音符を飛ばす":"A jumps, and A again in the air makes you float. B throws a note",
 "一時停止":"Paused",
-"AボタンかZキーで再開":"Press A or Z to go on",
+"AボタンかZキーで再開":"Press A or Z to resume",
 "AボタンかZキーでスタート":"Press A or Z to start",
 "AボタンかZキーでもう一回":"Press A or Z to play again",
 "三つの声と、ひとつのノイズ":"Three voices and one noise",
@@ -530,7 +530,7 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "クリア！":"Clear!",
 "チップ":"Chips",
 "曲を鳴らすチップの数":"Number of chips that play the songs",
-"設定を見るチップ":"Chip whose settings are shown",
+"設定を見るチップ":"Chip to show settings for",
 "チップ1":"Chip 1",
 "チップ2":"Chip 2",
 "チップ3":"Chip 3",
@@ -546,17 +546,290 @@ const EN={"YM2149（AY-3-8910）シミュレーター":"YM2149 (AY-3-8910) Simul
 "チップ3のC":"Chip 3, C",
 "ここまで":"Game Over",
 "おしまい":"The End",
-"手紙は、とどきました":"The letter has arrived"},
-EH={h2:"Everything here is under the <b>MIT License<\/b>, with its songs, sounds, games and pictures. You may change it and use it, also commercially.",h3:"Only the sound chip is a JavaScript port of <a href=\"https://github.com/dnotq/ym2149_audio\">ym2149_audio<\/a> by Matthew Hagerty, under BSD 3-Clause.",h4:"The source code is on <a href=\"https://github.com/MAJITRUE/ym2149-simulator\">GitHub<\/a>."};
+"手紙は、とどきました":"The letter arrived"},
+EH={"h2": "Everything here, including the songs, sounds, games and pictures, is under the <b>MIT License<\/b>. You may change it and use it commercially.", "h3": "The one exception is the part that makes the sound: it is a JavaScript port of <a href=\"https://github.com/dnotq/ym2149_audio\">ym2149_audio<\/a> by Matthew Hagerty, under BSD 3-Clause.", "h4": "The source code is on <a href=\"https://github.com/MAJITRUE/ym2149-simulator\">GitHub<\/a>.", "h5": "The shapes of the notes and other symbols are from Bravura (Steinberg, SIL Open Font License 1.1), which comes with VexFlow."};
 let lang=/^#(en|ja)$/.test(location.hash)?location.hash.slice(1):store.get('ssg-lang')||((navigator.language||'ja').startsWith('ja')?'ja':'en');
 const tl=s=>lang==='en'?EN[s]??s:s,JA=new WeakMap(),JH=new Map();
+// texts of the games. {0}, {1} stand for the parts that change, {0th} gives 1st, 2nd... A text that is not here is tried line by line, then left as it is
+const EG={"スコア":"Score",
+"スコア {0}":"Score {0}",
+"レベル{0} 体力{1}/{2}":"Lv {0}  HP {1}/{2}",
+"ステージ{0}":"Stage {0}",
+"ステージクリア！":"Stage Clear!",
+"音符 ぜんぶ！ +3000":"All notes! +3000",
+"音符 {0}/{1}":"Notes {0}/{1}",
+"スコア {0}　音符全部の面 {1}/3":"Score {0}　All notes on {1} of 3 stages",
+"{0}位でゴール！":"You finished {0th}!",
+"{0}秒　最速 {1}秒":"{0} s　Best {1} s",
+"{0}位":"{0th}",
+"{0}秒":"{0} s",
+"時速{0}km":"{0} km/h",
+"スタート！":"Go!",
+"最高":"Best",
+"残り":"Life",
+"ボム":"Bomb",
+"威力 {0}":"Power {0}",
+"かすり {0}":"Graze {0}",
+"取得ボーナス {0}":"Clear bonus {0}",
+"撃破":"Defeated",
+"時間切れ":"Time up",
+"ノイズの妖精 ザザ":"Hiss, the Noise Fairy",
+"矩形の姫 スクエア":"Square, the Square Princess",
+"雑音「ホワイトノイズの雨」":"Noise: White Noise Rain",
+"矩形「スクエアウェーブ」":"Pulse: Square Wave",
+"包絡「減衰するエンベロープ」":"Envelope: Slow Decay",
+"和音「三重らせんのアルペジオ」":"Chord: Triple Helix Arpeggio",
+"終曲「三つの矩形波と一つのノイズ」":"Finale: Three Squares, One Noise",
+"しずく":"Shizuku",
+"スクエア":"Square",
+"この曲、あなたが鳴らしてるの？":"Are you the one playing this song?",
+"そうよ。たった三音で、夜をうめつくすの。":"I am. With only three notes, I can fill the whole night.",
+"ノイズも入れたら、四つだよ。":"Four, if you count the noise.",
+"……よく聞いてるじゃない。なら、全部よけてみせて！":"...You do listen well. Then let me see you dodge it all!",
+"たたむ":"Fold",
+"{0}面　{1}":"Stage {0}: {1}",
+"便せんの谷":"Stationery Valley",
+"墨の海":"Sea of Ink",
+"消印の嵐":"Postmark Storm",
+"大ばさみ":"Giant Scissors",
+"墨の主":"Ink Lord",
+"大裁断機":"Great Shredder",
+"灯台守「この手紙を、\n海の むこうまで たのむよ」":"Keeper: Please take this letter\nacross the sea.",
+"灯台守「墨の海だ。\nはねる魚に 気をつけて」":"Keeper: This is the Sea of Ink.\nWatch out for leaping fish.",
+"灯台守「消印の嵐を ぬければ、\nもう すぐだ」":"Keeper: Get through this storm,\nand you're almost there.",
+"灯台守「大ばさみだ！\n突っ込んできたら よけて」":"Keeper: The Giant Scissors!\nWhen they charge, dodge.",
+"灯台守「墨の主だ！\n墨だまを ばらまくよ」":"Keeper: The Ink Lord!\nIt flings ink all over the place.",
+"灯台守「紙くずに されるな！\n口が 開いたら こわいぞ」":"Keeper: Don't end up as scraps!\nBeware when its mouth opens.",
+"『元気ですか』と、一行だけ。　スコア {0}":"One line, and that was all: \"How are you?\"　Score {0}",
+"声":"♪",
+"体力":"HP",
+"おと":"Tone",
+"ピン":"Pin",
+"たたかう":"Fight",
+"うた":"Sing",
+"でんち":"Battery",
+"にげる":"Run",
+"やめる":"Leave",
+"とじる":"Close",
+"……":"...",
+"いやしのうた":"Healing Song",
+"いやしのうた　{0}":"Healing Song  {0}",
+"ずっしりビート":"Heavy Beat",
+"まもりのわおん":"Shield Chord",
+"つづきから":"Continue",
+"はじめから":"New Game",
+"前の続きがあります":"Your last adventure is still here",
+"レベル{0}　つぎまで {1}　お金 {2}\n{3}・{4}":"Lv {0}  Next {1}  Gold {2}\n{3} / {4}",
+"お金 {0}　でんち {1}こ":"Gold {0}  Batteries {1}",
+"でんちを つかう（{0}こ）":"Use a Battery ({0})",
+"電源スタンド":"Charging Station",
+"部品屋":"Parts Shop",
+"長老の家":"Elder's House",
+"さびた洞くつ":"Rusty Cave",
+"こおりの山":"Ice Mountain",
+"ノイズ城":"Noise Castle",
+"ノイズ城 最上階":"Noise Castle Top",
+"すで":"Bare Hands",
+"はんだごて":"Soldering Iron",
+"テスターの剣":"Tester Sword",
+"ひかりの剣":"Sword of Light",
+"ぬののふく":"Cloth Shirt",
+"どうのよろい":"Copper Armor",
+"きんメッキのよろい":"Gold-Plated Armor",
+"ひかりのよろい":"Armor of Light",
+"なにかの ネジ":"Some Sort of Screw",
+"やる気のないバグ":"the Unmotivated Bug",
+"ぐるぐるネジ":"the Spinning Screw",
+"ねばるハンダ":"the Clingy Solder",
+"ねぶそくのバグ":"the Sleepy Bug",
+"声の大きいバグ":"the Loud Bug",
+"きどった銀ネジ":"the Stuck-Up Silver Screw",
+"ひややかな氷":"the Cold-Hearted Ice",
+"しもやけバグ":"the Frostbitten Bug",
+"ザーザー兵":"the Static Soldier",
+"まじめなバグ騎士":"the Earnest Bug Knight",
+"サビ隊長":"Captain Rust",
+"フリーズ":"Freeze",
+"エコー":"Echo",
+"ノイズ大王":"King Noise",
+"むかし、基板の国には\nいつも音楽がありました。":"Long ago, the Circuit Kingdom\nwas always full of music.",
+"メロディ、ハーモニー、ベース。\n三つの声が、ひとつの音楽を\nつくっていました。":"Melody, Harmony and Bass.\nThree voices made one music.",
+"ところがある夜……":"Then, one night...",
+"ハーモニーが、消えました。":"Harmony vanished.",
+"ベースが、消えました。":"Bass vanished.",
+"さいごに、メロディも。":"And last of all, Melody.",
+"のこったのは、\nザッ、ザッという ノイズだけ。":"All that was left was noise.\nKssh. Kssh.",
+"チップの子、ピンは\n村のみんなに起こされました。\nまずは長老の家（右の家）へ。":"The villagers woke up Pin,\na young chip. First stop: the Elder's\nhouse, the one on the right.",
+"まずは 長老の家へ 行こう。\n右の家だ。中に 入って話そう。":"First, to the Elder's house.\nIt's the one on the right.\nGo inside and talk.",
+"大きな岩が 橋を ふさいでいる。\n歌が あれば どいてくれそうだ。":"A big rock is blocking the bridge.\nIt might move aside for a song.",
+"岩の門が とじている。\n低い、重い音に 反応しそうだ。":"The stone gate is shut.\nIt might respond to a low, heavy\nsound.",
+"ガチャ。\n「はい、こちら 記録センター。\nここまでの冒険、書いておきますね」":"Click.\n\"Records Center, hello. I'll write\ndown your adventure so far.\"",
+"「えーと、ピンさん、ピンさん……\nはい、レベル{0}ですね。\nたまには 水分も とってください」":"\"Let's see. Pin, Pin... Ah, here.\nLevel {0}. Do remember to drink some\nwater now and then.\"",
+"「つぎのレベルまで あと {0}。\n数えるの、けっこう 好きなんです」":"\"{0} to go until your next level.\nI rather enjoy counting.\"",
+"「外は いいお天気ですか？\nここ、窓が ないんですよ」":"\"Is it nice out? We don't have\nany windows here.\"",
+"ガチャン。\nツー、ツー、ツー……。":"Clunk.\nBeep, beep, beep...",
+"電源スタンド「じゅうでん していきな！\nお代はいらないよ」":"Attendant: Come on in and charge up!\nIt's on the house.",
+"ピンは 元気になった！\nここまでの冒険を 記録しました。":"Pin is fully charged!\nYour adventure has been saved.",
+"電源スタンド「あ、起きた。\nお金を 半分 おとしたみたいだよ。\nむりは しないでね」":"Attendant: Oh, you're awake. Looks\nlike you dropped half your gold.\nTake it easy, okay?",
+"部品屋「いらっしゃい！\nいまは 音がなくて、さびしい店だよ」":"Shopkeeper: Welcome! It's a lonely\nlittle shop, now that there's no\nsound.",
+"部品屋「お金が たりないみたいだね」":"Shopkeeper: Looks like you're short\non gold.",
+"部品屋「気をつけてな！」":"Shopkeeper: Take care out there!",
+"なにかの ネジを 手に入れた！\n部品屋「それ、なにに 使うの？」":"Pin got Some Sort of Screw!\nShopkeeper: What are you going to\nuse that for?",
+"でんちを 手に入れた！":"Pin got a Battery!",
+"{0}を 手に入れた！":"Pin got the {0}!",
+"長老「おお、ピンか。\n聞こえるじゃろう、このノイズが」":"Elder: Ah, Pin. You hear it too,\ndon't you? This noise.",
+"長老「メロディ、ベース、ハーモニー。\n三つの声が ノイズ大王に さらわれた。\n声がなければ、音楽は鳴らん」":"Elder: Melody, Bass, Harmony. King\nNoise took all three voices. Without\nthem, there is no music.",
+"長老「メロディは 北の\nさびた洞くつに とじこめられておる。\n行ってくれるか、ピン」":"Elder: Melody is locked up in the\nRusty Cave, to the north.\nWill you go, Pin?",
+"長老「バグどもは ぬすんだ声で\n鳴っておる。たたかいの間だけは、\n音楽が 聞こえるはずじゃ」":"Elder: Those bugs run on the stolen\nvoices. So while you fight, and only\nthen, you should hear music.",
+"まかせて":"I'll go!",
+"長老から 40もらった！":"The Elder gave Pin 40 gold!",
+"長老「部品屋で したくをして、\n村の下の出口から 出るんじゃ。\nつかれたら 電源スタンドへな」":"Elder: Get ready at the Parts Shop,\nthen leave by the south exit. If you\ntire, visit the Charging Station.",
+"長老「さびた洞くつは 村の北じゃ。\nむりをせず、レベルを上げるんじゃぞ」":"Elder: The Rusty Cave is north of the\nvillage. No heroics, now. Gain a few\nlevels first.",
+"長老「おお、メロディが聞こえる！\n東の橋の岩も、歌でどくはず。\nベースは 北東の こおりの山じゃ」":"Elder: Oh, Melody's voice! A song will\nmove the rock on the east bridge. Bass\nis northeast, on Ice Mountain.",
+"長老「低い音が はらにひびくのう。\n南東のノイズ城への道が 開いたぞ。\nハーモニーは そこにおる」":"Elder: I feel that low sound in my\nbelly. The way southeast, to Noise\nCastle, is open. Harmony is there.",
+"長老「三つの声が そろった！\nあとは ノイズ大王だけじゃ。\n……じゃが、なぜ さらったのかのう」":"Elder: All three voices are back! Only\nKing Noise is left. ...But why did he\ntake them, I wonder?",
+"女の子「みんなの声が する！\nでも、なにか足りない気もするの」":"Girl: I can hear everyone! But I feel\nlike something is still missing.",
+"女の子「ドン、ドンって。\nからだが ゆれちゃう！」":"Girl: Boom, boom! It makes me want to\nsway!",
+"女の子「この歌、知ってる！\nラララ……うれしいな」":"Girl: I know this song!\nLa la la... I'm so happy.",
+"女の子「朝が きたのに、だれも\n教えてくれなかったの。ザザッて\nいってたけど、あれ、おはようかな」":"Girl: It was morning, and nobody told\nme. Something did go kssh, though.\nMaybe that was \"good morning\"?",
+"まいごの おんぷ「ハーモニーの 声だ！\n……ねえ、あの子の声は？\nだれも さがして あげないの？」":"Lost Note: That's Harmony's voice!\n...Hey, what about that other kid's\nvoice? Isn't anyone looking for it?",
+"まいごの おんぷ「夜になるとね、\nお城から ザッ、ザッて 聞こえるの。\nあれ、泣いてるんだと 思う」":"Lost Note: At night I hear it from the\ncastle. Kssh, kssh. I think somebody\nis crying.",
+"つり人「むかし ノイズって子がいてね。\nうるさいって、だれも\nいっしょに やらなかったんだ」":"Fisherman: There once was a kid named\nNoise. \"Too loud,\" they said, and\nnobody would play with him.",
+"つり人「岩が どいたねえ。歌が すきなんだ。\n……むかし ノイズって子も 来てたよ。\nうるさいって、おいかえされてた」":"Fisherman: It moved. Rocks love songs.\n...A kid named Noise came here, too.\nThey called him loud and sent him off.",
+"つり人「この岩、歌が すきでねえ。\n聞かせてやると どくんだけど。\nわたしの歌では だめだった」":"Fisherman: This rock loves songs. Sing\nto it, and it moves. My singing didn't\ndo the trick.",
+"おじさん「大王は 力をためたあとが\nいたいぞ。ハーモニーで 守れ！」":"Old Guy: The king hits hard after he\ngathers his strength. Let Harmony\nshield you!",
+"おじさん「大けがしても あわてるな。\nメーターが 0に なるまでに\nかいふくすれば、セーフだ！」":"Old Guy: Badly hurt? Don't panic. Heal\nbefore the meter rolls down to 0, and\nyou're safe!",
+"おじさん「大けがしても、メーターが\n0になる前なら セーフだ。あわてるな。\n敵は せなかから さわると いいぞ。\n……おじさんの せなかは だめだ」":"Old Guy: Badly hurt? Don't panic.\nYou're safe until the meter hits 0.\nAlso, try touching foes from behind.\n...Not me, though.",
+"『やさしい はんだづけ』。\nやさしくは なかった。":"\"Soldering Made Easy\".\nIt was not easy.",
+"『長老の日記』。\n「きょうも ノイズが うるさい。\n……言いすぎたかもしれん」":"\"The Elder's Diary\".\n\"Noise was loud again today.\n...Perhaps I went too far.\"",
+"水を やりすぎた 顔を している。":"It has the look of a plant that gets\ntoo much water.",
+"長老の いす。\nまだ すこし あたたかい。":"The Elder's chair.\nStill a little warm.",
+"『売れのこり図鑑』。\nこの店の 自伝らしい。":"\"A Field Guide to Unsold Goods\".\nIt seems to be the shop's memoirs.",
+"本の あいだに、30年前の\n値札が はさまっている。\nおなじ 値段だ。":"Between the books is a price tag from\n30 years ago. The price hasn't\nchanged.",
+"よく見ると つくりものだ。\n水を あげてしまった。":"On closer look, it's fake.\nPin has already watered it.",
+"ためし座り用。\n売りものでは ないらしい。":"For trying out.\nApparently not for sale.",
+"『ぐっすり充電』。\n3ページ目で ねむくなった。":"\"The Deep Sleep Charge\".\nPin got drowsy on page 3.",
+"宿帳だ。\nいちばん さいごの名前は\n「ザザ」。日付は ずっと 前。":"The guest book. The last name in it is\n\"Kssh\". The date is long, long ago.",
+"葉っぱの かげで、\nだれかが 充電している。\nそっと しておこう。":"Someone is charging behind the leaves.\nBest leave them be.",
+"すわると ふかふかで、\n冒険を わすれそうになる。":"It's so soft that Pin nearly forgets\nabout the adventure.",
+"水に 自分の顔が うつっている。\nおもったより 四角い。":"Pin's face is reflected in the water.\nIt's squarer than expected.",
+"魚が こっちを 見ている。\nさきに 目を そらした。":"A fish is staring.\nPin looked away first.",
+"ただの 木だ。\n……と 思わせている 木だ。":"Just a tree.\n...Or so it would have you believe.",
+"木に 耳を あてた。\nザッ、と 小さな 音がした。":"Pin put an ear to the tree.\nThere was a tiny kssh.",
+"とくに 変わった ところは ない。":"Nothing out of the ordinary.",
+"宝箱だ！ でんちを 1こ 見つけた。":"A treasure chest! Pin found a Battery.",
+"宝箱だ！ でんちを {0}こ 見つけた。":"A treasure chest!\nPin found {0} Batteries.",
+"宝箱だ！ お金を {0} 見つけた。":"A treasure chest!\nPin found {0} gold.",
+"宝箱だ！ {0}を 手に入れた！\nさっそく 身につけた。":"A treasure chest!\nPin got the {0},\nand put it on right away.",
+"メロディ":"Melody",
+"ベース":"Bass",
+"ハーモニー":"Harmony",
+"{0}の声が もどった！\n音楽に {1}が 聞こえる！":"{0}'s voice is back!\nYou can hear {1} in the music!",
+"サビ隊長「ギギギ……。\nこの声は 大王さまの ものだ！」":"Captain Rust: Creeeak...\nThis voice belongs to His Majesty!",
+"メロディ「ありがとう、ピン。\nひとりで歌うの、さみしかったんだ」":"Melody: Thank you, Pin.\nIt was lonely, singing by myself.",
+"「いやしのうた」を おぼえた！\n体力を かいふくする。":"Pin learned Healing Song!\nIt restores HP.",
+"メロディ「東の橋の岩は、\nわたしの歌で どいてくれるはず」":"Melody: The rock on the east bridge\nshould move aside for my song.",
+"フリーズ「……ウゴクナ。\nスベテ、トマレ」":"Freeze: ...DO NOT MOVE.\nEVERYTHING, STOP.",
+"ベース「よう。助かったぜ。\nおれがいないと、しまらないだろ？」":"Bass: Hey. Thanks for the save.\nThings fall apart without me, huh?",
+"「ずっしりビート」を おぼえた！\n重い音で、大きなダメージ。":"Pin learned Heavy Beat!\nA heavy sound that deals big damage.",
+"ベース「ノイズのやつ、泣いてたぜ。\n……あいつ、わるいやつなのかな」":"Bass: That Noise guy was crying, you\nknow. ...Is he really a bad guy?",
+"かべに 小さな字で 書いてある。\n「ぼくの音は、だれも\nなまえを よんでくれない」":"There's tiny writing on the wall.\n\"My sound has a name.\nNobody ever calls it.\"",
+"エコー「ダレダ……ダレダ……。\n……ア、ジブンカ」":"Echo: WHO'S THERE... WHO'S THERE...\n...OH. IT'S ME.",
+"ハーモニー「みんなの声が する。\nやっと、かさねられるね」":"Harmony: I can hear the others.\nAt last, we can sing together.",
+"「まもりのわおん」を おぼえた！\nしばらく ダメージが 半分になる。":"Pin learned Shield Chord!\nIt halves damage for a while.",
+"おくに 上への かいだんが 見える。":"There are stairs up, at the back.",
+"ノイズ大王「ザザ……ザザザ……！\nまた ぼくから、とりあげるのか！」":"King Noise: Kssh... Ksssshh...!\nAre you going to take them away\nfrom me again?!",
+"ノイズ大王「三つ ならべたのに。\n……どうして、だれも\n歌わないの」":"King Noise: I lined up all three.\n...So why won't anybody sing?",
+"大王の からだが くずれて……":"The king's body crumbles...",
+"中から、小さな子が 出てきた。":"Out of it comes a small child.",
+"ノイズ「……ぼく、ノイズ。\nザザッて しか、鳴れないんだ」":"Noise: ...I'm Noise.\nKssh is the only sound I can make.",
+"ノイズ「うるさくして、ごめんね。\n……もう ちょっとだけ、\nここに いても いい？」":"Noise: Sorry I was so loud.\n...Can I stay here, just a little\nlonger?",
+"ノイズに 手を さしだす？":"Hold out a hand to Noise?",
+"いっしょに やろう":"Let's play!",
+"ノイズ「…………」\n\nしずかすぎて、さみしい。":"Noise: ......\n\nIt's too quiet. It's lonely.",
+"ピン「いま、鳴ってみて。\nいつもの ザザッで いいから」":"Pin: Try making a sound now.\nYour usual kssh is fine.",
+"ノイズ「……こう？」":"Noise: ...Like this?",
+"メロディ「あ！ 歌いやすい！」":"Melody: Oh! It's easier to sing!",
+"ベース「なんだよ。\nノイズが いると しまるな！」":"Bass: What do you know. It all comes\ntogether with Noise in!",
+"ハーモニー「あれ。……きみ、\n前から いたよね。\nずっと うしろで、ザッて」":"Harmony: Wait. ...You were there\nbefore, weren't you? Always in the\nback, going kssh.",
+"ノイズ「……ぼくの音、\nここだったんだ」":"Noise: ...So this is where\nmy sound belongs.",
+"基板の国に、音楽が もどりました。":"Music returned to the Circuit Kingdom.",
+"それは 前よりも ずっと\nはずむような 音楽でした。":"And it had far more bounce\nthan before.",
+"三つの声と、ひとつのノイズ。\nどれが 欠けても、この曲には\nなりません。":"Three voices and one noise.\nTake any one away,\nand it isn't this song.",
+"なにかの ネジは、\nさいごまで なにかの ネジでした。":"As for Some Sort of Screw, it remained\nsome sort of screw to the very end.",
+"レベル{0}　{1}分の冒険":"Level {0}　{1} min of adventure",
+"{0}の うしろを とった！":"Pin caught {0} from behind!",
+"{0}に うしろを とられた！":"{0} caught Pin from behind!",
+"{0}が ゆくてを ふさいだ！":"{0} blocks the way!",
+"{0}と 目が合った。\nどちらも そらさなかった。":"{0} and Pin locked eyes.\nNeither looked away.",
+"{0}が なにか 言いたそうだ。":"{0} seems to have something to say.",
+"{0}が とびだしてきた！":"{0} jumped out!",
+"{0}は ぼーっと 空を見ている。":"{0} is staring blankly at the sky.",
+"{0}は 帰りたそうに している。":"{0} looks ready to go home.",
+"{0}は まわりすぎて 目がまわった。":"{0} spun too much and got dizzy.",
+"{0}は じぶんの足に くっついた。":"{0} got stuck to its own feet.",
+"{0}は 立ったまま 寝ている。":"{0} is asleep on its feet.",
+"{0}は 大きな あくびをした。":"{0} gave a big yawn.",
+"{0}は 「わっ！！」と さけんだ。\nちょっと びっくりした。":"{0} yelled \"BOO!!\"\nPin was a little startled.",
+"{0}は かみを なおしている。\n（かみは ない）":"{0} is fixing its hair.\n(It has no hair.)",
+"{0}は ふっと 鼻でわらった。":"{0} let out a little snort.",
+"{0}は 手を こすりあわせている。":"{0} is rubbing its hands together.",
+"{0}は チャンネルを さがしている。":"{0} is looking for a channel.",
+"{0}は ていねいに おじぎをした。":"{0} bowed politely.",
+"{0}は 力を ためている……！":"{0} is gathering strength...!",
+"{0}の ためた力が ばくはつ！":"{0} lets it all out!",
+"ピンの こうげき！":"Pin attacks!",
+"{0}の こうげき！":"{0} attacks!",
+"{0}の たいあたり！":"{0} charges into Pin!",
+"{0}は ポカポカ なぐってきた！":"{0} pummels Pin!",
+"ピンは {0}の ダメージ！":"Pin takes {0} damage!",
+"ピンは いたいところを うった！":"Right where it hurts!",
+"バチコーン！！":"KAPOW!!",
+"{0}に {1}の ダメージ！":"{0} takes {1} damage!",
+"まだ、うたう声が ない……。":"There's no voice to sing with yet...",
+"おとが たりない！":"Not enough Tone!",
+"いやしのうた！\n体力が {0} かいふくした。":"Healing Song!\nPin recovers {0} HP.",
+"まもりのわおん！\nあたたかい音が ピンを つつむ。":"Shield Chord!\nA warm sound wraps around Pin.",
+"ずっしりビート！":"Heavy Beat!",
+"でんちを もっていない！":"No Batteries left!",
+"でんちを つかった！\n体力が 60 かいふくした。":"Pin used a Battery!\nPin recovers 60 HP.",
+"にげられない！":"There's no running from this!",
+"すたこら にげた！":"Pin scurried away!",
+"くつひもを ふんで、\nにげられなかった！":"Pin tripped on a shoelace\nand couldn't get away!",
+"まもりのわおんが きえた。":"Shield Chord wore off.",
+"ザザッ……という 音が、\n小さくなった。":"The kssh... grew quiet.",
+"{0}に かった！":"Pin beat {0}!",
+"けいけんち {0}、お金 {1}":"{0} EXP, {1} gold",
+"{0}は\nしゅんとして 帰っていった。\nけいけんち {1}、お金 {2}":"{0} went home, crestfallen.\n{1} EXP, {2} gold",
+"{0}は\n「また あした」と 言った。\nけいけんち {1}、お金 {2}":"{0} said, \"See you tomorrow.\"\n{1} EXP, {2} gold",
+"{0}は\nふかく おじぎをして 去った。\nけいけんち {1}、お金 {2}":"{0} bowed deeply and left.\n{1} EXP, {2} gold",
+"{0}は\nしゅみを 見つけに 旅立った。\nけいけんち {1}、お金 {2}":"{0} set off to find a hobby.\n{1} EXP, {2} gold",
+"{0}は\nもう ねむい時間だった。\nけいけんち {1}、お金 {2}":"{0} should have been in bed by now.\n{1} EXP, {2} gold",
+"{0}は 目が合っただけで\nあやまってきた。\nけいけんち {1}、お金 {2}":"One look, and {0} apologized.\n{1} EXP, {2} gold",
+"ノイズ大王「それ、ぼくにも\nちょうだい！」\nハーモニーが すいこまれた！":"King Noise: Give me some of that, too!\nHarmony was sucked in!",
+"すいこまれた声が、\n大王の ザザッと かさなった。":"The voice he took in\nblended with the king's kssh.",
+"ノイズ大王「……いま、ちょっと\n音楽だった？」":"King Noise: ...Just now, was that\na little bit like music?",
+"レベル{0}に 上がった！":"Pin reached level {0}!",
+"なんだか くつが 小さく感じる。":"These shoes feel a bit small somehow.",
+"せすじが 2ミリ のびた。":"Pin's back got 2 mm straighter.",
+"むかしの なやみが 小さく見える。":"Old worries look smaller now.",
+"鏡を見たら、いい顔だった。":"The face in the mirror looked good.",
+"ピンの メーターが 0に なった。\n目のまえが まっしろだ……。":"Pin's meter hit 0.\nEverything goes white...",
+"{0}　{1}":"{0}  {1}"};
+const EP=Object.keys(EG).filter(k=>k.includes('{0}')).sort((a,b)=>b.length-a.length).map(k=>[new RegExp('^'+k.replace(/[.*+?^$|()[\]\\]/g,'\\$&').replace(/\{\d\}/g,'([^\\n　]+?)')+'$'),EG[k]]),EC=new Map(),
+ nth=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th'),eg=s=>EG[s]??EN[s],
+ eg1=s=>{const e=eg(s);if(e!==undefined)return e;for(const[r,t]of EP){const m=s.match(r);if(m)return t.replace(/\{(\d)(th)?\}/g,(_,i,o,at)=>{const v=m[+i+1],w=o?nth(+v):eg(v)??v;return!at||/[\n.!?] ?$/.test(t.slice(0,at))?w.replace(/^the /,'The '):w})}};
+function tg(s){if(lang!=='en'||typeof s!=='string'||!/[^\0-\xff]/.test(s))return s;let r=EC.get(s);if(r===undefined){r=eg1(s)??s.split('\n').map(l=>eg1(l)??l).join('\n');if(EC.size>500)EC.clear();EC.set(s,r)}return r}
+// lines of at most w half-width letters, broken at spaces
+function wrapEn(s,w){const o=[];for(const l of s.split('\n')){let c='';for(const q of l.split(' ')){if(c&&c.length+1+q.length>w){o.push(c);c=q}else c=c?c+' '+q:q}o.push(c)}return o}
 // every text of the page once: the Japanese original is remembered, so that both directions work
 function translate(){const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('pre,script,style,#ft dl,[data-h],[data-live]')?2:1});for(let n;n=w.nextNode();){const o=JA.get(n)??n.data,k=o.trim();if(!k||!(k in EN))continue;JA.set(n,o);const v=o.replace(k,tl(k));if(n.data!==v)n.data=v}
  for(const e of document.querySelectorAll('[aria-label],[title]'))for(const a of['aria-label','title']){const v=e.getAttribute(a);if(v===null)continue;const m=JH.get(e)||{};const o=m[a]??v;const R=o.match(/^R(\d+) (?:ビット(\d)|をリセット)$/);if(!R&&!(o in EN))continue;m[a]=o;JH.set(e,m);e.setAttribute(a,R&&lang==='en'?R[2]?`R${R[1]} bit ${R[2]}`:`Reset R${R[1]}`:tl(o))}
  $('cp').textContent=tl('コピー');$('fc').textContent=tl('全部コピー');
  for(const e of document.querySelectorAll('[data-h]')){const o=JH.get(e)??e.innerHTML;JH.set(e,o);e.innerHTML=lang==='en'?EH[e.dataset.h]:o}
+ for(const e of document.querySelectorAll('#ft dl [data-en]')){const o=JH.get(e)??e.textContent;JH.set(e,o);e.textContent=lang==='en'?e.dataset.en:o}
  document.documentElement.lang=lang;document.title=tl('YM2149（AY-3-8910）シミュレーター');$('la').textContent=lang==='en'?'日本語':'EN';$('la').lang=lang==='en'?'ja':'en'}
-function setLang(v){lang=v;store.set('ssg-lang',v);translate();pw();lagUi();muUi();shown='';full();bgn=null;if(game){$('gh').innerHTML=icon(game)+tl(game.name);$('gw').textContent=tl(game.how);place()}SCORE.show(true);dirty=true;fresh=2}
+function setLang(v){lang=v;store.set('ssg-lang',v);translate();pw();lagUi();muUi();shown='';full();bgn=null;if(game){RPG.refold();$('gh').innerHTML=icon(game)+tl(game.name);$('gw').textContent=tl(game.how);place()}SCORE.show(true);dirty=true;fresh=2}
 // ---- demos (60 frames/s) ----
 let dirty=true,song=null,sf=0,cur='';
 const per=m=>Math.round(CLK/16/(440*2**((m-69)/12)));
@@ -1165,7 +1438,7 @@ function render(V,M,on,box,W,z){const ps=M.ids.map((_,i)=>i).filter(i=>on[M.ids[
    if(b===b0&&st.length>1)new V.StaveConnector(st[0],st[st.length-1]).setType(V.StaveConnector.type.SINGLE_LEFT).setContext(c).draw();
    if(st.length>1)new V.StaveConnector(st[0],st[st.length-1]).setType(b===last?V.StaveConnector.type.BOLD_DOUBLE_RIGHT:V.StaveConnector.type.SINGLE_RIGHT).setContext(c).draw();
    const xs=[...at].sort((p,q)=>p[0]-q[0]);if(!xs.length||xs[0][0])xs.unshift([0,nx]);out.push({b,y:Y+(ys[0]-10)*z,h:(ys[ys.length-1]-ys[0]+60)*z,x:xs.map(([p,q])=>[p,q*z]),end:(x+w)*z,line:Y});x+=w}
-  if(b0)text(svg,x0+2,ys[0]-6,b0+1,11);else{ps.forEach((i,j)=>text(svg,0,ys[j]+24,tl(PART[M.ids[i]][0]),11.5));text(svg,ind,12,`♩＝${Math.round(M.bpm)}${M.swing?tl('　跳ねるリズムで'):''}`,13)}
+  if(b0)text(svg,x0+2,ys[0]-6,b0+1,11);else{ps.forEach((i,j)=>text(svg,0,ys[j]+24,tl(PART[M.ids[i]][0]),11.5));text(svg,ind,12,`♩${lang==='en'?'=':'＝'}${Math.round(M.bpm)}${M.swing?tl('　跳ねるリズムで'):''}`,13)}
   Y+=H*z}
  return out}
 // ---- the panel ----
@@ -1265,7 +1538,7 @@ const CARS=[spr(CAR),spr(CAR,{R:'#2f6fe0',r:'#173f8c'}),spr(CAR,{R:'#f2f2ee',r:'
 const HEART=spr(['.RR.RR.','RRRRRRR','RRRRRRR','.RRRRR.','..RRR..','...R...']);
 const put=(s,x,y,flip,w=s.width,h=s.height)=>{x=Math.round(x);y=Math.round(y);if(flip){p.save();p.translate(x+w,y);p.scale(-1,1);p.drawImage(s,0,0,w,h);p.restore()}else p.drawImage(s,x,y,w,h)};
 const box=(c,x,y,w,h)=>{p.fillStyle=c;p.fillRect(Math.round(x),Math.round(y),Math.ceil(w),Math.ceil(h))};
-const TAU=Math.PI*2;let txt=[];const T=(s,x,y,size=12,al='left',col='#fff',clip)=>txt.push([s,x,y,size,al,col,clip]);
+const TAU=Math.PI*2;let txt=[];const T=(s,x,y,size=12,al='left',col='#fff',clip)=>txt.push([tg(s),x,y,size,al,col,clip]);
 const inp={},hit={};let game=null,mode='',gt=0,paused=false;muUi();
 const RANK={'文字':0,'決定':1,'レベルアップ':5,'回復':4,'剣':3,'サイレン':4,'ショット':1,'コイン':2,'ジャンプ':2,'レーザー':2,'ダメージ':3,'爆発':3,'パワーアップ':4,'ベル':4,'くぐる':3,'まもり':4};
 function se(n){if(!run)return;if(!song?.F){if(!cur&&!gag)load(n);return}if(fx&&(RANK[fx.n]??3)>(RANK[n]??3)&&fx.i<22)return;startFx(n)}
@@ -1416,7 +1689,7 @@ const LOOT={d1:[['でんち',2],['お金',45],['でんち',1],['お金',30]],d2:
 const ARMS=[['すで',0],['はんだごて',6],['テスターの剣',13],['ひかりの剣',21]],GEAR=[['ぬののふく',0],['どうのよろい',5],['きんメッキのよろい',11],['ひかりのよろい',18]];
 const THEME={h:['#c99a62','#bd8e57','#6b4a33','#f0dfc0'],g:['#74bd5e','#66ad52'],c:['#7a5a46','#6d4f3d','#3a2820','#523a2d'],i:['#cfe6f2','#bcd9ea','#4f7f9f','#6d9fbe'],n:['#3a3350','#332c47','#15101f','#251d36']};
 const gulp='、。」！？…ーっゃゅょ';
-function fold(s,w=20){const o=[];for(const l of s.split('\n')){let c='',left=l.length;for(const ch of l){left--;if(c.length>=w&&!gulp.includes(ch)&&(left>1||c.length>w)){o.push(c);c=''}c+=ch}o.push(c)}return o}
+function fold(s,w=20){if(lang==='en'&&!/[ぁ-んァ-ヶ一-龥]/.test(s))return wrapEn(s,w*2-2);const o=[];for(const l of s.split('\n')){let c='',left=l.length;for(const ch of l){left--;if(c.length>=w&&!gulp.includes(ch)&&(left>1||c.length>w)){o.push(c);c=''}c+=ch}o.push(c)}return o}
 const VOICES=[['#ffd23f','#fff0b0'],['#ff7d9c','#ffd0dc'],['#5bdcec','#d0f8ff']].map(([M,m])=>spr([...PUFF,'...OO....OO...','..OOO....OOO..'],{...PC2,M,m,P:'#ffffff'})),NOTE3=rim(spr(['..CCCCCC','..CCCCCC','..C....C','..C....C','..C....C','CCC..CCC','CCC..CCC']),'#2b1b3d');
 const hush1=()=>{song=null;for(let i=8;i<11;i++)sh[i]=0;flush()};
 const RPG={name:'RPG',how:'Aで話す・決定、Bでもどる・メニュー',id:0,
@@ -1429,7 +1702,9 @@ begin(){this.go(async()=>{let s=null;try{s=JSON.parse(store.get('ssg-rpg'))}catc
  this.enter('town',9,8);await this.wait(30);await this.say('チップの子、ピンは\n村のみんなに起こされました。\nまずは長老の家（右の家）へ。')})},
 // --- small helpers for the story: each one waits for the player
 go(f){const id=this.id;this.busy=true;f().then(()=>{if(id===this.id)this.busy=false})},
-say(t){const id=this.id,l=fold(t),pages=[];for(let i=0;i<l.length;i+=3)pages.push(l.slice(i,i+3));return new Promise(r=>{this.msg={pages,i:0,n:0,r:()=>id===this.id&&r()}})},
+pages(t){const l=fold(tg(t)),o=[];for(let i=0;i<l.length;i+=3)o.push(l.slice(i,i+3));return o},
+refold(){const m=this.msg;if(m){m.pages=this.pages(m.t);m.i=Math.min(m.i,m.pages.length-1);m.n=999}},
+say(t){const id=this.id,pages=this.pages(t);return new Promise(r=>{this.msg={t,pages,i:0,n:0,r:()=>id===this.id&&r()}})},
 menu(items,x,y,w,cancel){const id=this.id;return new Promise(r=>{this.mn={items,x,y,w,cancel,i:0,r:v=>id===this.id&&r(v)}})},
 wait(n){const id=this.id;return new Promise(r=>{this.wt={n,r:()=>id===this.id&&r()}})},
 get mhp(){return 24+this.lv*8},get mmp(){return 6+this.lv*3},get at(){return 6+this.lv*2.4+ARMS[this.wp][1]},get df(){return 3+this.lv*1.5+GEAR[this.ar][1]},need(){return Math.round(9*this.lv**1.75)},
@@ -1503,7 +1778,7 @@ async fight(def,boss,edge=0){const e=this.foe={...def,max:def.hp,x:0},S=t=>this.
     else if(n==='まもりのわおん'){guard=4;se('まもり');await S('まもりのわおん！\nあたたかい音が ピンを つつむ。')}
     else{const d=Math.round(this.hitBy(this.at*1.75,e.df));e.hp-=d;se('爆発');this.hitF=20;await this.wait(20);await S(`ずっしりビート！\n${e.n}に ${d}の ダメージ！`)}}
    if(c===2){if(!this.bat){await S('でんちを もっていない！');continue}this.bat--;done=true;this.hp=Math.min(this.mhp,this.hp+60);this.mp=Math.min(this.mmp,this.mp+4);se('回復');await S('でんちを つかった！\n体力が 60 かいふくした。')}
-   if(c===3){if(boss){await S('にげられない！');continue}done=true;if(Math.random()<.75){se('ジャンプ');await S('すたこら にげた！');this.fighting=false;this.hp=Math.max(1,Math.min(this.hpv,this.mhp));this.back();return false}await S('くつひもを ふんで、\nにげられなかった！')}}
+   if(c===3){if(boss){await S('にげられない！');continue}done=true;if(Math.random()<.75){se('ジャンプ');await S('すたこら にげた！');this.fighting=false;this.hp=Math.max(1,Math.round(Math.min(this.hpv,this.mhp)));this.back();return false}await S('くつひもを ふんで、\nにげられなかった！')}}
   if(e.hp<=0){this.dead=false;e.hp=0;this.fighting=false;this.hp=Math.max(1,Math.round(this.hpv>this.hp?this.hpv:this.hp));this.hpv=this.hp;se('爆発');this.dying=30;await this.wait(34);if(e.n==='ノイズ大王')hush1();else music(boss?'ボスげきは':'しょうり');const x=Math.round(e.xp*2);this.xp+=x;this.gold+=e.g;await S(boss?e.n==='ノイズ大王'?'ザザッ……という 音が、\n小さくなった。':`${e.n}に かった！${x?`\nけいけんち ${x}、お金 ${e.g}`:''}`:`${e.n}は\n${['しゅんとして 帰っていった。','「また あした」と 言った。','ふかく おじぎをして 去った。','しゅみを 見つけに 旅立った。','もう ねむい時間だった。'][Math.random()*5|0]}\nけいけんち ${x}、お金 ${e.g}`);
    if(x)await this.levels();gag=7&~this.voice;if(boss){this.scene='map';music(MAPS[this.map].song)}else this.back();return true}
   if(e.n==='ノイズ大王'){const q=e.hp/e.max;if(q<.66&&!e.s1){e.s1=1;gag=2;this.fl=10;se('魔法');await S('ノイズ大王「それ、ぼくにも\nちょうだい！」\nハーモニーが すいこまれた！')}else if(q<.33&&!e.s2){e.s2=1;gag=0;this.fl=10;await S('すいこまれた声が、\n大王の ザザッと かさなった。');await this.wait(50);await S('ノイズ大王「……いま、ちょっと\n音楽だった？」');skip=true}}
@@ -1515,7 +1790,7 @@ async status(){for(;;){this.note=`レベル${this.lv}　つぎまで ${this.need
 step(){this.time++;for(const k of['shake','fl','hitF','dying','label'])if(this[k]>0)this[k]--;
  if(this.fighting){if(this.hpv<this.hp)this.hpv=Math.min(this.hp,this.hpv+.7);else if(this.hpv>this.hp)this.hpv=Math.max(this.hp,this.hpv-.085);if(this.hpv<=0&&!this.dead){this.dead=true;if(this.mn){const m=this.mn;this.mn=null;m.r(-9)}}}
  if(this.wt){if(--this.wt.n<=0){const r=this.wt.r;this.wt=null;r()}return}
- if(this.msg){const m=this.msg,L=m.pages[m.i].join('').length;if(m.n<L){m.n+=inp.a?2:.8;if((m.n|0)%3===0&&gt%4===0)se('文字');if(hit.a&&m.n>3)m.n=L}else if(hit.a||hit.b){if(++m.i<m.pages.length)m.n=0;else{this.msg=null;m.r()}}return}
+ if(this.msg){const m=this.msg,L=m.pages[m.i].join('').length;if(m.n<L){m.n+=(inp.a?2:.8)*(lang==='en'?2:1);if((m.n|0)%3===0&&gt%4===0)se('文字');if(hit.a&&m.n>3)m.n=L}else if(hit.a||hit.b){if(++m.i<m.pages.length)m.n=0;else{this.msg=null;m.r()}}return}
  if(this.mn){const m=this.mn,d=(hit.down?1:0)-(hit.up?1:0);if(d){m.i=(m.i+d+m.items.length)%m.items.length;se('文字')}if(hit.a){this.mn=null;se('決定');m.r(m.i)}else if(hit.b&&m.cancel){this.mn=null;m.r(-1)}return}
  if(this.busy||this.scene!=='map')return;this.roam();if(this.busy)return;
  if(this.mv>0){this.mv-=2;if(this.mv<=0){this.mv=0;this.arrive()}return}
@@ -1571,8 +1846,8 @@ draw(){const M=MAPS[this.map].m;this.low=false;
  else{const e=this.foe,c=this.shake?(this.shake&2?3:-3):0;this.trip();const big=e.max>100,w=big?88:60,h=w*.85,y=112-h/2+Math.sin(gt/20)*2,k=this.hitF>0&&this.hitF&2;
   if(!(k||this.dying&&this.dying&1||e.hp<=0&&!this.dying)){const x=128-w/2;if(typeof e.s==='string')this.noise(x,y-4,w,w*.95);else put(e.s,x,y,false,w,h)}
   const Y=146+c;this.win(88,Y,80,44);T('ピン',128,Y+8,9.5,'center');T('体力',94,Y+21,9);T('おと',94,Y+34,9);this.reel(this.hpv,120,Y+14);this.reel(this.mp,120,Y+28)}
- if(this.note){const l=this.note.split('\n');this.win(24,24,208,14+l.length*14);l.forEach((s,i)=>T(s,128,38+i*14,11,'center'))}
- if(this.msg){const m=this.msg,q=this.scene==='battle'||this.scene==='map'&&this.low?6:138;this.win(4,q,248,52);let n=m.n;m.pages[m.i].forEach((l,i)=>{if(n>0)T(l.slice(0,Math.ceil(n)),13,q+12+i*14,11.5);n-=l.length});if(n>=0&&gt&16)T('▼',240,q+45,9,'center')}
+ if(this.note){const l=tg(this.note).split('\n');this.win(24,24,208,14+l.length*14);l.forEach((s,i)=>T(s,128,38+i*14,11,'center'))}
+ if(this.msg){const m=this.msg,q=this.scene==='battle'||this.scene==='map'&&this.low?6:138;this.win(4,q,248,52);let n=m.n;m.pages[m.i].forEach((l,i)=>{if(n>0)txt.push([l.slice(0,Math.ceil(n)),13,q+12+i*14,11.5,'left','#fff']);n-=l.length});if(n>=0&&gt&16)T('▼',240,q+45,9,'center')}
  if(this.mn){const m=this.mn,h=m.items.length*14+10;const y=Math.min(m.y,GH-h-2);this.win(m.x,y,m.w,h);m.items.forEach((s,i)=>{T(s,m.x+18,y+12+i*14,11);if(i===m.i)T('▶',m.x+7,y+12+i*14,8)})}
  if(this.fl>0)box(`rgba(255,255,255,${this.fl/24})`,0,0,GW,GH)}};
 // 5. bullet curtain: drawn at twice the resolution, playfield on the left and the score panel on the right
@@ -1659,10 +1934,10 @@ draw(){box('#1a1230',0,0,GW,GH);p.save();p.beginPath();p.rect(FX0,FY0,FW,FH);p.c
  p.restore();p.imageSmoothingEnabled=false;p.strokeStyle='#8a7fd0';p.lineWidth=1;p.strokeRect(FX0-.5,FY0-.5,FW+1,FH+1);
  if(b){T(String(Math.max(0,Math.ceil(b.left/60))),FX0+FW-5,FY0+9,11,'right',b.left<600?'#ff9a80':'#fff');T(b.who.n,FX0+6,FY0+15,8);for(let i=b.i+1;i<b.list.length;i++)box('#ffe08a',FX0+6+(i-b.i-1)*6,FY0+21,4,4)}
  if(this.bont)T(this.bon,FX0+FW/2,FY0+66,12,'center','#ffe08a');
- const n=this.note;if(n){{const k=Math.min(1,n.t/22),big=n.t<62,z=big?Math.min(10,150/n.s.length):8;T(n.s,FX0+FW-5+(1-k)*60,big?FY0+96:FY0+FH-7,z,'right',big?'#ffd6ea':'#ffd6eab0')}}
- const X=178,L=(s,v,y,c)=>{T(s,X,y,9,'left','#b9b0e8');T(v,X,y+12,12,'left',c)};T('弾幕',X,18,18,'left','#ffd6ea');L('スコア',String(this.sc),40);L('最高',String(Math.max(this.sc,best('danmaku')||0)),68);T('残り',X,98,9,'left','#b9b0e8');for(let i=0;i<this.hp;i++)put(HEART,X+24+i*9,95);T('ボム',X,114,9,'left','#b9b0e8');for(let i=0;i<this.bom;i++){box('#3fd88a',X+25+i*9,111,6,6);box('#fff',X+27+i*9,113,2,2)}
+ const n=this.note;if(n){{const k=Math.min(1,n.t/22),big=n.t<62,z=big?Math.min(10,150/wide(tg(n.s))):8;T(n.s,FX0+FW-5+(1-k)*60,big?FY0+96:FY0+FH-7,z,'right',big?'#ffd6ea':'#ffd6eab0')}}
+ const X=178,L=(s,v,y,c)=>{T(s,X,y,9,'left','#b9b0e8');T(v,X,y+12,12,'left',c)};T('弾幕',X,18,Math.min(18,76/wide(tg('弾幕'))),'left','#ffd6ea');L('スコア',String(this.sc),40);L('最高',String(Math.max(this.sc,best('danmaku')||0)),68);T('残り',X,98,9,'left','#b9b0e8');for(let i=0;i<this.hp;i++)put(HEART,X+24+i*9,95);T('ボム',X,114,9,'left','#b9b0e8');for(let i=0;i<this.bom;i++){box('#3fd88a',X+25+i*9,111,6,6);box('#fff',X+27+i*9,113,2,2)}
  T(`威力 ${this.pow}`,X,130,9,'left','#b9b0e8');T(`かすり ${this.gz}`,X,146,9,'left','#b9b0e8');
- if(this.say){const[w,s,k]=this.say.l[this.say.i];p.drawImage(k?QUEEN:HEROINE,k?104:14,78,k?60:58,k?78:69);box('#fff',FX0+4,146,FW-8,38);box('#1a1230',FX0+5.5,147.5,FW-11,35);T(w,FX0+10,154,8.5,'left','#ffd6ea');fold(s,16).forEach((l,i)=>T(l,FX0+10,165+i*11,9));}}};
+ if(this.say){const[w,s,k]=this.say.l[this.say.i];p.drawImage(k?QUEEN:HEROINE,k?104:14,78,k?60:58,k?78:69);box('#fff',FX0+4,146,FW-8,38);box('#1a1230',FX0+5.5,147.5,FW-11,35);T(w,FX0+10,154,8.5,'left','#ffd6ea');fold(tg(s),16).forEach((l,i)=>T(l,FX0+10,165+i*11,9));}}};
 // 6. ORIZURU: a folded-paper crane carries a letter into the picture. World units: x right, y up, z away from the eye.
 const FL=170,HY=86,PZ=40,DARK=[27,18,54];
 const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),RC=new Map();
@@ -1769,7 +2044,7 @@ const ORI={name:'オリヅル便',res:2,how:'Aで撃つ。Bで紙飛行機にな
   p.restore();
   for(let i=0;i<6;i++){if(i<this.hp)put(HEART,7+i*10,7);else{p.globalAlpha=.3;put(HEART,7+i*10,7);p.globalAlpha=1}};T(`スコア ${this.sc}`,249,13,12,'right');box('#00000066',7,19,64,5);box(this.gau>=50?PAL.C:'#8a93a0',7,19,.64*this.gau,5);T('たたむ',74,22,9);put(STAMPI,7,28,false,8,9);T(`${this.st}`,18,33,10);
   if(b&&this.ph==='boss'){box('#00000066',148,35,100,5);box('#e8452c',148,35,100*Math.max(0,b.hp/b.max),5);T(L.boss,144,38,10,'right')}
-  if(this.note>0&&mode==='play'){T(`${this.lv+1}面　${L.name}`,128,64,22,'center',PAL.Y)}if(this.say&&mode==='play'){const n=Math.floor(this.say.t*.6);let k=0;this.say.s.split('\n').forEach((l,i)=>{T(l.slice(0,Math.max(0,n-k)),54,166+i*14,11);k+=l.length})}}};
+  if(this.note>0&&mode==='play'){T(`${this.lv+1}面　${L.name}`,128,64,fit(tg(`${this.lv+1}面　${L.name}`),22),'center',PAL.Y)}if(this.say&&mode==='play'){const n=Math.floor(this.say.t*(lang==='en'?1.2:.6));let k=0;tg(this.say.s).split('\n').forEach((l,i)=>{T(l.slice(0,Math.max(0,n-k)),54,166+i*14,11);k+=l.length})}}};
 const STAMPI=spr(['WWWWWWWW','WGGGGGGW','WGGYYGGW','WGYYYYGW','WGGGGGGW','WGGGGGGW','WGGGGGGW','WGGGGGGW','WWWWWWWW'],{W:'#fff6e4',G:'#2f9f8a',Y:'#ffd23f'});
 const GAMES=[DAN,ACTION,RPG,ORI,SHOOT,RACE];
 // button icons come from the games' own sprites
@@ -1792,8 +2067,8 @@ function press(k,v){if(v&&!inp[k])hit[k]=true;inp[k]=v;if(v&&paused){paused=fals
 let bgn='';function bgm(){const n=run&&song?.F&&!(gag&8)?'BGM♪ '+tl(cur):'';if(n!==bgn){bgn=n;$('bg').textContent=n}}
 // letters are square, or half as wide for plain ones: the size at which a line fits on the picture
 const wide=s=>[...s].reduce((a,c)=>a+(c>'\u00ff'?1:.5),0),fit=(s,z)=>Math.min(z,Math.floor(236/wide(s)*2)/2);
-// the second line of the end screens: in English where needed, and cut at its wide spaces when it is long
-function ends(s){if(lang==='en')for(const[a,b]of[['『元気ですか』と、一行だけ。','Just one line: “How are you?”'],[/スコア /g,'Score '],[/音符全部の面 (.*)/,'All notes: $1 stages'],[/最速 ([\d.]+)秒/,'Best $1 s'],[/([\d.]+)秒/g,'$1 s'],[/レベル(\d+)　(\d+)分の冒険/,'Level $1　$2 minutes']])s=s.replace(a,b);return wide(s)*14>236?s.split('　'):[s]}
+// the second line of the end screens: cut at its wide spaces when it is long
+function ends(s){s=tg(s);return wide(s)*14>236?s.split('　'):[s]}
 // steps of 1/60 s. acu is the time not played yet; what is left over is kept near 3 ms, so that times that are a little early or late still give one step a frame.
 // After a gap of 25 to 50 ms one step is held back: when the next frame follows at once it takes that step, otherwise two are played then
 let acu=0,lt=0,ls=0;
@@ -1826,7 +2101,7 @@ let padq=false,was='';function tickGame(now){if(!game)return;{const w=mode+(game
  const veil=()=>{gx.fillStyle='rgba(6,14,18,.62)';gx.fillRect(0,0,W,Hh);txt=[]};
  if(paused){veil();T(tl('一時停止'),128,92,24,'center');T(tl('AボタンかZキーで再開'),128,122,12,'center')}
  else if(mode==='title'){veil();const b=game===RPG?null:best({'アクション':'action','シューティング':'shoot','弾幕':'danmaku','レース':'race','オリヅル便':'ori'}[game.name]);if(game===RPG)T(tl('三つの声と、ひとつのノイズ'),128,48,13,'center');T(tl(game.name),128,78,fit(tl(game.name),30),'center',PAL.Y);T(tl('AボタンかZキーでスタート'),128,116,13,'center');if(b)T(lang==='en'?game===RACE?`Best ${b} s`:`High score ${b}`:game===RACE?`最速 ${b}秒`:`ハイスコア ${b}`,128,140,12,'center')}
- else if(mode!=='play'){veil();const a=lang==='en'?tl(game.end[0]).replace(/^(\d+)位でゴール！$/,'Finished in place $1'):game.end[0],l=ends(game.end[1]);T(a,128,74,fit(a,28),'center',mode==='clear'?PAL.Y:'#ff9a80');l.forEach((x,i)=>T(x,128,106+i*18,fit(x,14),'center'));if(gt>25)T(tl('AボタンかZキーでもう一回'),128,124+l.length*18,12,'center')}
+ else if(mode!=='play'){veil();const a=tg(game.end[0]),l=ends(game.end[1]);T(a,128,74,fit(a,28),'center',mode==='clear'?PAL.Y:'#ff9a80');l.forEach((x,i)=>T(x,128,106+i*18,fit(x,14),'center'));if(gt>25)T(tl('AボタンかZキーでもう一回'),128,124+l.length*18,12,'center')}
  for(const[s,x,y,z,al,c,cl]of txt){if(!s)continue;const o=word(String(s),Math.round(z*k*2)/2,c,cl?0:3*k),X=Math.round(x*k-(al==='center'?o.tw/2:al==='right'?o.tw:0)-o.pad),Y=Math.round(y*k-o.e.height/2);
   if(cl){gx.save();gx.beginPath();gx.rect(cl[0]*k,cl[1]*k,cl[2]*k,cl[3]*k);gx.clip();gx.drawImage(o.e,X,Y);gx.restore()}else gx.drawImage(o.e,X,Y)}}
 const KM={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down',KeyZ:'a',Space:'a',Enter:'a',KeyX:'b',ShiftLeft:'slow',ShiftRight:'slow',Backspace:'b'};

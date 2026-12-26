@@ -73,7 +73,7 @@ The demo page plays them with sheet music (up to eight parts with three chips). 
 
 ## Extra: mini games
 
-Six games use the songs as background music: a bullet hell shooter, a platformer, an RPG, a 3D rail shooter, a vertical shooter and a racing game. They work with a keyboard, touch or a gamepad. The dialogue in the games is in Japanese.
+Six games use the songs as background music: a bullet hell shooter, a platformer, an RPG, a 3D rail shooter, a vertical shooter and a racing game. They work with a keyboard, touch or a gamepad.
 
 ![Platformer](docs/game.png)
 
